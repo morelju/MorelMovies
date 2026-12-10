@@ -1,0 +1,33 @@
+# 🎬 Morel Movies
+
+Un blind test cinéma à jouer entre amis, sur téléphone ou sur ordinateur.
+
+## Comment on joue
+
+1. On ouvre le site et on entre **son pseudo** et le **code d'accès** commun.
+2. On choisit un jeu :
+   - **Questions** : 10 questions tirées au hasard, **20 secondes** pour taper sa réponse.
+   - **Extraits sonores** : un extrait de musique ou de dialogue, **10 secondes** pour trouver le film. *(en construction)*
+3. Bonne réponse = **100 points**, plus un **bonus de vitesse** pouvant aller jusqu'à 100 points. Mauvaise réponse ou temps écoulé : 0.
+4. Le **classement** garde le meilleur score de chaque joueur.
+
+Pas besoin d'écrire la réponse parfaitement : les majuscules, les accents, les articles (« le », « la »…) et les petites fautes de frappe sont tolérés.
+
+## Ajouter ou modifier des questions
+
+Tout se trouve dans le fichier `data/questions.json`. Chaque question contient :
+- `question` : le texte affiché ;
+- `answer` : la réponse montrée au joueur ;
+- `accept` : les réponses acceptées (variantes, titre original…) ;
+- `keywords` *(facultatif)* : les mots-clés suffisants pour valider une réponse longue.
+
+Une fois le fichier modifié sur GitHub, le site se met à jour tout seul en une minute environ.
+
+## Mise en ligne (une seule fois)
+
+1. Sur [vercel.com](https://vercel.com), se connecter avec GitHub et importer ce repo.
+2. Dans *Settings → Environment Variables*, ajouter :
+   - `ACCESS_CODE` : le code à donner aux joueurs ;
+   - `SESSION_SECRET` : une longue suite de caractères au hasard.
+3. Pour le classement : dans l'onglet *Storage*, créer une base **Neon (Postgres)** et la relier au projet. La variable `DATABASE_URL` est ajoutée automatiquement.
+4. Relancer un déploiement (*Deployments → Redeploy*). C'est en ligne !

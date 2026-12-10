@@ -1,0 +1,1044 @@
+[
+  {
+    "id": 1,
+    "category": "Mel Brooks",
+    "question": "Quel pianiste célèbre apparaît dans « Le shérif est en prison » ?",
+    "answer": "Count Basie",
+    "accept": [
+      "Count Basie"
+    ],
+    "keywords": [
+      [
+        "basie"
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Mel Brooks",
+    "question": "Parmi les films suivants (Le shérif est en prison, Frankenstein Junior et La folle histoire du monde) quel est celui où Harvey Korman n'apparaît pas ?",
+    "answer": "Frankenstein Junior",
+    "accept": [
+      "Frankenstein Junior"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Mel Brooks",
+    "question": "Qu'est-ce que Béarnaise a en horreur ?",
+    "answer": "les échecs",
+    "accept": [
+      "échecs",
+      "jeu d'échecs"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Mel Brooks",
+    "question": "Comment s'appelle l'oiseau de Mr Rimbaud ?",
+    "answer": "Pierrot",
+    "accept": [
+      "Pierrot"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Mel Brooks",
+    "question": "Selon Mel Brooks, combien de commandements aurait récupéré Moïse ?",
+    "answer": "15",
+    "accept": [
+      "15",
+      "quinze"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "Mel Brooks",
+    "question": "Quel personnage célèbre prête sa voix au narrateur de « La folle histoire du monde » ?",
+    "answer": "Orson Welles",
+    "accept": [
+      "Orson Welles",
+      "Orson Wells"
+    ],
+    "keywords": [
+      [
+        "welles",
+        "wells"
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "category": "Mel Brooks",
+    "question": "Quelle musique fait l'ouverture de « La folle histoire du monde » ?",
+    "answer": "Ainsi parlait Zarathoustra",
+    "accept": [
+      "Ainsi parlait Zarathoustra",
+      "Also sprach Zarathustra"
+    ],
+    "keywords": [
+      [
+        "zarathoustra",
+        "zarathustra"
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "category": "Mel Brooks",
+    "question": "Comment s'appelle le cheval vedette des courses de char du cirque Maxime ?",
+    "answer": "Miracle",
+    "accept": [
+      "Miracle"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "Mel Brooks",
+    "question": "Quelle est la profession de Comicus ?",
+    "answer": "philosophe forain",
+    "accept": [
+      "philosophe forain"
+    ],
+    "keywords": [
+      [
+        "philosophe"
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "category": "Mel Brooks",
+    "question": "Comment s'appelle l'agent de Comicus ?",
+    "answer": "Starcus",
+    "accept": [
+      "Starcus"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "Mel Brooks",
+    "question": "Dans « La folle histoire du monde », quel est le châtiment pour un esclave qui insulte un représentant de l'ordre ?",
+    "answer": "la fosse aux lions",
+    "accept": [
+      "la fosse aux lions"
+    ],
+    "keywords": [
+      [
+        "fosse"
+      ],
+      [
+        "lion",
+        "lions"
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "category": "Mel Brooks",
+    "question": "Dans quel rôle Cloris Leachman apparaît-elle dans « La folle histoire du monde » ?",
+    "answer": "Madame Defarge",
+    "accept": [
+      "Madame Defarge"
+    ],
+    "keywords": [
+      [
+        "defarge"
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "category": "Mel Brooks",
+    "question": "Dans « La folle histoire du monde » quel peintre célèbre vient rendre visite à Jésus et ses apôtres ?",
+    "answer": "Léonard de Vinci",
+    "accept": [
+      "Léonard de Vinci",
+      "Leonardo da Vinci",
+      "De Vinci"
+    ],
+    "keywords": [
+      [
+        "vinci"
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "category": "Mel Brooks",
+    "question": "Quel est l'acteur qui interprète le rôle du moine aveugle dans « Frankenstein Junior » ?",
+    "answer": "Gene Hackman",
+    "accept": [
+      "Gene Hackman"
+    ],
+    "keywords": [
+      [
+        "hackman"
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "category": "Mel Brooks",
+    "question": "Dans quel film de Mel Brooks apparaît Christopher Lloyd ?",
+    "answer": "To be or not to be",
+    "accept": [
+      "To be or not to be"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "Mel Brooks",
+    "question": "Dans quel film de Mel Brooks l'acteur Tim Matheson (le capitaine Birkhead, coureur de jupons invétéré de 1941) apparaît-il ?",
+    "answer": "To be or not to be",
+    "accept": [
+      "To be or not to be"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "Spielberg",
+    "question": "Quel dessin animé le général Stilwell va-t-il regarder dans 1941 ?",
+    "answer": "Dumbo",
+    "accept": [
+      "Dumbo"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "Spielberg",
+    "question": "Spielberg utilise, au début de 1941, la musique d'un autre de ses films. De quel film s'agit-il ?",
+    "answer": "Les dents de la mer",
+    "accept": [
+      "Les dents de la mer",
+      "Jaws"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "Spielberg",
+    "question": "Dans 1941, quelle couleur le caporal Sitarski ne peut-il supporter ?",
+    "answer": "le jaune",
+    "accept": [
+      "jaune"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "Spielberg",
+    "question": "Dans 1941, quel est le nom de l'avenue sur laquelle habitent les Douglas ?",
+    "answer": "Popcorn avenue",
+    "accept": [
+      "Popcorn avenue"
+    ],
+    "keywords": [
+      [
+        "popcorn"
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "category": "Spielberg",
+    "question": "Quel acteur joue le rôle de l'officier nazi de 1941 ?",
+    "answer": "Christopher Lee",
+    "accept": [
+      "Christopher Lee",
+      "Lee"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "Spielberg",
+    "question": "Quel acteur joue le rôle de Buffalo Bill Kelso dans 1941 ?",
+    "answer": "John Belushi",
+    "accept": [
+      "John Belushi"
+    ],
+    "keywords": [
+      [
+        "belushi"
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "category": "Spielberg",
+    "question": "Quelle est la nationalité du professeur Belloq, ennemi juré d'Indiana Jones ?",
+    "answer": "française",
+    "accept": [
+      "française",
+      "français",
+      "France"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "Spielberg",
+    "question": "Dans quel pays Marion Ravenwood vit-elle lorsque Indiana Jones la retrouve ?",
+    "answer": "Népal",
+    "accept": [
+      "Népal"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "Spielberg",
+    "question": "Dans « Indiana Jones et le temple maudit », combien de pierres de Sankara y a-t-il en tout ?",
+    "answer": "5",
+    "accept": [
+      "5",
+      "cinq"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "Spielberg",
+    "question": "Dans 1941, quel fruit est jeté du haut d'une grande roue ?",
+    "answer": "un pamplemousse",
+    "accept": [
+      "un pamplemousse"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "Comédies US & UK",
+    "question": "Comment s'appelle le village où sévit El Guapo dans « Les trois amigos » ?",
+    "answer": "Santo Poco",
+    "accept": [
+      "Santo Poco"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "Comédies US & UK",
+    "question": "Compléter : Lucky Day, Dusty Bottoms et Ned… ?",
+    "answer": "Nederlander",
+    "accept": [
+      "Nederlander"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "Comédies US & UK",
+    "question": "Quelle est la nationalité de l'aviateur renégat dans « Les trois amigos » ?",
+    "answer": "allemande",
+    "accept": [
+      "allemande",
+      "allemand",
+      "Allemagne"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "Comédies US & UK",
+    "question": "Dans « Les trois amigos », près de quoi le chevalier invisible se cache-t-il ?",
+    "answer": "le buisson chantant",
+    "accept": [
+      "le buisson chantant"
+    ],
+    "keywords": [
+      [
+        "buisson"
+      ],
+      [
+        "chantant"
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "category": "Comédies US & UK",
+    "question": "Quel est l'emploi de Mahoney au début de « Police Academy »",
+    "answer": "employé de parking",
+    "accept": [
+      "voiturier"
+    ],
+    "keywords": [
+      [
+        "parking",
+        "voiturier",
+        "stationnement",
+        "parc"
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "category": "Comédies US & UK",
+    "question": "Le lieutenant Harris, dans « Police Academy », a surnommé sa section « F », « F » comme ?",
+    "answer": "fumier",
+    "accept": [
+      "fumier"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "Spielberg",
+    "question": "Combien d'épreuves doit passer Indiana Jones pour atteindre le Graal ?",
+    "answer": "3",
+    "accept": [
+      "3",
+      "trois"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "Spielberg",
+    "question": "Dans « La dernière croisade », comment s'appelle le canyon où est caché le Graal ?",
+    "answer": "le canyon du croissant de lune",
+    "accept": [
+      "le canyon du croissant de lune"
+    ],
+    "keywords": [
+      [
+        "croissant"
+      ],
+      [
+        "lune"
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "category": "Spielberg",
+    "question": "Aux frontières de quels pays se trouve enfermé le père d'Indiana Jones ?",
+    "answer": "à la frontière austro-allemande",
+    "accept": [
+      "à la frontière austro-allemande"
+    ],
+    "keywords": [
+      [
+        "autriche",
+        "austro",
+        "autrichienne"
+      ],
+      [
+        "allemagne",
+        "allemande",
+        "allemand"
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "category": "Spielberg",
+    "question": "Dans « La dernière croisade », comment s'appelle la confrérie chargée de veiller sur le Graal ?",
+    "answer": "l'épée cruciforme",
+    "accept": [
+      "l'épée cruciforme"
+    ],
+    "keywords": [
+      [
+        "epee"
+      ],
+      [
+        "cruciforme"
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "category": "Spielberg",
+    "question": "D'après Indiana Jones, dans quoi Marcus Brody est-il capable de se perdre ?",
+    "answer": "son propre musée",
+    "accept": [
+      "son propre musée"
+    ],
+    "keywords": [
+      [
+        "musee"
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "category": "Spielberg",
+    "question": "Dans quel autre film de Spielberg/Lucas apparaît Walter Donovan, le millionnaire américain renégat de « La dernière croisade » ?",
+    "answer": "L'empire contre-attaque",
+    "accept": [
+      "L'empire contre-attaque",
+      "The Empire Strikes Back"
+    ],
+    "keywords": [
+      [
+        "empire"
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "category": "Spielberg",
+    "question": "Dans Indiana Jones, d'où vient le nom « Indiana » ?",
+    "answer": "le nom du chien de George Lucas",
+    "accept": [
+      "le nom du chien de George Lucas"
+    ],
+    "keywords": [
+      [
+        "chien"
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "category": "Spielberg",
+    "question": "« Laissez mes hommes être les rochers et les arbres, et les oiseaux dans le ciel ». A qui Henry Jones attribue-t-il cette phrase ?",
+    "answer": "Charlemagne",
+    "accept": [
+      "Charlemagne"
+    ]
+  },
+  {
+    "id": 41,
+    "category": "Spielberg",
+    "question": "Dans « La dernière croisade », à quoi Indiana se réfère-t-il quand il parle de son « porte-bonheur » ?",
+    "answer": "son briquet",
+    "accept": [
+      "son briquet"
+    ],
+    "keywords": [
+      [
+        "briquet"
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "category": "Spielberg",
+    "question": "Quel est l'instrument de navigation manquant aux japonais dans 1941 ?",
+    "answer": "une boussole",
+    "accept": [
+      "boussole",
+      "compas"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "Spielberg",
+    "question": "Qu'utilisent les japonais pour récupérer la boussole de Hollis Wood ?",
+    "answer": "du jus de pruneau",
+    "accept": [
+      "du jus de pruneau"
+    ],
+    "keywords": [
+      [
+        "pruneau",
+        "pruneaux"
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "category": "Comédies US & UK",
+    "question": "Quel cadeau les bandits d'El Guapo lui offrent-ils pour son anniversaire ?",
+    "answer": "un pull-over",
+    "accept": [
+      "pull-over",
+      "pull",
+      "pullover",
+      "chandail"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "Comédies US & UK",
+    "question": "Dans « Les trois amigos », quel serait, selon Dusty, l'inconvénient de la tequila ?",
+    "answer": "ça fait grossir",
+    "accept": [
+      "ça fait grossir"
+    ],
+    "keywords": [
+      [
+        "grossir",
+        "grossit"
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "category": "Comédies US & UK",
+    "question": "Dans « Les trois amigos », combien coûte le télégramme envoyé aux trois amigos ?",
+    "answer": "10 pesos",
+    "accept": [
+      "10 pesos"
+    ],
+    "keywords": [
+      [
+        "10",
+        "dix"
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "category": "Comédies US & UK",
+    "question": "Dans « Les trois amigos », quel terme équivoque est utilisé pour décrire El Guapo ?",
+    "answer": "infâme",
+    "accept": [
+      "infâme"
+    ]
+  },
+  {
+    "id": 48,
+    "category": "Comédies US & UK",
+    "question": "Dans « Y a-t-il un flic pour sauver le président », à qui Franck attribue-t-il le fait que « tout Washington est sous la coupe d'une bande de babouins » ?",
+    "answer": "aux électeurs",
+    "accept": [
+      "aux électeurs"
+    ],
+    "keywords": [
+      [
+        "electeur",
+        "electeurs"
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "category": "Comédies US & UK",
+    "question": "Dans « Y a-t-il un flic pour sauver le président », comment Franck a-t-il abattu son millième trafiquant de drogue ?",
+    "answer": "en garant sa voiture",
+    "accept": [
+      "en garant sa voiture"
+    ],
+    "keywords": [
+      [
+        "garant",
+        "garer",
+        "gare",
+        "garee",
+        "creneau",
+        "stationnant",
+        "stationner",
+        "manoeuvre"
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "category": "Comédies US & UK",
+    "question": "Outre son infirmité, quelle particularité présente le docteur Meinheimmer ?",
+    "answer": "marque de naissance en forme de madone sur la fesse",
+    "accept": [
+      "marque de naissance en forme de madone sur la fesse"
+    ],
+    "keywords": [
+      [
+        "madone",
+        "vierge"
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "category": "Comédies US & UK",
+    "question": "Dans « Y a-t-il un flic pour sauver la reine », comment s'appelle le bateau transportant la drogue ?",
+    "answer": "le I love you",
+    "accept": [
+      "I love you"
+    ],
+    "keywords": [
+      [
+        "i love you"
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "category": "Comédies US & UK",
+    "question": "Dans « Y a-t-il un flic pour sauver le président », jusqu'à quelle ville Norberg reste-t-il coincé sous un autobus ?",
+    "answer": "Détroit",
+    "accept": [
+      "Détroit"
+    ]
+  },
+  {
+    "id": 53,
+    "category": "Comédies US & UK",
+    "question": "Comment s'appelle le tueur à gage envoyé par Quentin Habsbourg pour tuer Franck et Jane dans « Y a-t-il un flic pour sauver le président » ?",
+    "answer": "Hector Sauvage",
+    "accept": [
+      "Hector Sauvage"
+    ],
+    "keywords": [
+      [
+        "sauvage"
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "category": "Comédies US & UK",
+    "question": "Dans quel type d'endroit Franck Drebin « adore-t-il » aller faire une petite trempette ?",
+    "answer": "les égouts",
+    "accept": [
+      "les égouts"
+    ],
+    "keywords": [
+      [
+        "egout",
+        "egouts"
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "category": "Spielberg",
+    "question": "Comment s'appelle la ville à partir de laquelle, grâce à un plan tracé par Henri Jones, l'emplacement du Graal peut-il être trouvé ?",
+    "answer": "Alexandretta",
+    "accept": [
+      "Alexandretta",
+      "Alexandrette",
+      "Iskenderun"
+    ]
+  },
+  {
+    "id": 56,
+    "category": "Spielberg",
+    "question": "Dans « Le temple maudit », comment Demi-Lune fait-il pour rompre l'enchantement dont est victime Indiana Jones ?",
+    "answer": "une brûlure avec une torche",
+    "accept": [
+      "une brûlure avec une torche"
+    ],
+    "keywords": [
+      [
+        "torche",
+        "bruler",
+        "brulure",
+        "brule",
+        "feu",
+        "flamme"
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "category": "Spielberg",
+    "question": "Quel est le dessert proposé aux convives du banquet donné par le Maharadja de Pankot ?",
+    "answer": "cervelle de singe en sorbet",
+    "accept": [
+      "cervelle de singe en sorbet"
+    ],
+    "keywords": [
+      [
+        "cervelle",
+        "cerveau",
+        "cervelles"
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "category": "Spielberg",
+    "question": "De quelle ville Indiana Jones doit-il s'échapper précipitamment avec Demi-Lune et Willie au début du temple maudit ?",
+    "answer": "Shanghai",
+    "accept": [
+      "Shanghai",
+      "Shanghaï"
+    ]
+  },
+  {
+    "id": 59,
+    "category": "Comédies US & UK",
+    "question": "Quelle phrase l'acolyte du professeur Fatalitas se plaît-il à répéter ?",
+    "answer": "C'est diabolique",
+    "accept": [
+      "C'est diabolique"
+    ],
+    "keywords": [
+      [
+        "diabolique"
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "category": "Comédies US & UK",
+    "question": "Quel est le nom de l'acteur jouant le rôle de l'acolyte du professeur Fatalitas ?",
+    "answer": "Peter Falk",
+    "accept": [
+      "Peter Falk"
+    ],
+    "keywords": [
+      [
+        "falk"
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "category": "Comédies US & UK",
+    "question": "De quel sport Maggie DuBois a-t-elle remporté les championnats internationaux féminins ?",
+    "answer": "l'escrime",
+    "accept": [
+      "l'escrime"
+    ]
+  },
+  {
+    "id": 62,
+    "category": "Comédies US & UK",
+    "question": "Dans « Un poisson nommé Wanda », combien d'essais faut-il à Ken pour tuer la vieille dame à cause de laquelle son chef est détenu ?",
+    "answer": "3",
+    "accept": [
+      "3",
+      "trois"
+    ]
+  },
+  {
+    "id": 63,
+    "category": "Comédies US & UK",
+    "question": "Dans quelle organisation Otto travaillait-il avant le casse dans « Un poisson nommé Wanda » ?",
+    "answer": "la CIA",
+    "accept": [
+      "CIA"
+    ]
+  },
+  {
+    "id": 64,
+    "category": "Comédies US & UK",
+    "question": "Comment s'appelle la fille d'Archie Leach dans « Un poisson nommé Wanda » ?",
+    "answer": "Porschia",
+    "accept": [
+      "Porschia",
+      "Portia",
+      "Porsha",
+      "Porchia"
+    ]
+  },
+  {
+    "id": 65,
+    "category": "Comédies US & UK",
+    "question": "Dans « Un poisson nommé Wanda », quelle insulte met Otto hors de lui ?",
+    "answer": "débile",
+    "accept": [
+      "débile",
+      "stupide"
+    ]
+  },
+  {
+    "id": 66,
+    "category": "Comédies US & UK",
+    "question": "Vers quelle ville s'envolent Archie et Wanda pour l'happy ending de « Un poisson nommé Wanda » ?",
+    "answer": "Rio de Janeiro",
+    "accept": [
+      "Rio de Janeiro"
+    ],
+    "keywords": [
+      [
+        "rio"
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "category": "Comédies US & UK",
+    "question": "Dans « Un poisson nommé Wanda », où Archie Leach a-t-il appris à boxer ?",
+    "answer": "Oxford",
+    "accept": [
+      "Oxford"
+    ]
+  },
+  {
+    "id": 68,
+    "category": "Comédies US & UK",
+    "question": "Dans « Un poisson nommé Wanda », quelle langue Archie apprécie-t-il parler ?",
+    "answer": "le russe",
+    "accept": [
+      "le russe"
+    ]
+  },
+  {
+    "id": 69,
+    "category": "Comédies US & UK",
+    "question": "Quelle est la profession d'Archie Leach dans « Un poisson nommé Wanda » ?",
+    "answer": "avocat",
+    "accept": [
+      "avocat"
+    ],
+    "keywords": [
+      [
+        "avocat",
+        "barrister"
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "category": "Comédies US & UK",
+    "question": "Citer un film, en plus de « Un poisson nommé Wanda », dans lequel apparaît John Cleese.",
+    "answer": "Sacré Graal, La vie de Brian, Le sens de la vie, Créatures féroces, Bandits bandits…",
+    "accept": [
+      "Sacré Graal, La vie de Brian, Le sens de la vie, Créatures féroces, Bandits bandits…"
+    ],
+    "keywords": [
+      [
+        "sacre graal",
+        "holy grail",
+        "vie de brian",
+        "life of brian",
+        "sens de la vie",
+        "meaning of life",
+        "creatures feroces",
+        "fierce creatures",
+        "bandits bandits",
+        "time bandits",
+        "silverado",
+        "shrek",
+        "harry potter",
+        "clockwise",
+        "le monde ne suffit pas",
+        "meurs un autre jour"
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "category": "Comédies US & UK",
+    "question": "Dans « Sacré Graal », d'après le chevalier Bedevere, une sorcière doit peser aussi lourd qu'un… ?",
+    "answer": "canard",
+    "accept": [
+      "canard"
+    ]
+  },
+  {
+    "id": 72,
+    "category": "Comédies US & UK",
+    "question": "Dans « Sacré Graal », quel emblème orne l'écu du chevalier Robin ?",
+    "answer": "une poule",
+    "accept": [
+      "une poule"
+    ],
+    "keywords": [
+      [
+        "poule",
+        "poulet"
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "category": "Comédies US & UK",
+    "question": "Dans « Sacré Graal », que réclament les chevaliers qui disent « Ni » pour droit de passage sur leurs terres ?",
+    "answer": "un jardinet",
+    "accept": [
+      "un jardinet"
+    ],
+    "keywords": [
+      [
+        "jardinet",
+        "jardin",
+        "buisson",
+        "arbuste"
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "category": "Comédies US & UK",
+    "question": "Quel animal est jeté sur le roi Arthur et ses chevaliers par les hargneux français dans « Sacré Graal » ?",
+    "answer": "une vache",
+    "accept": [
+      "une vache"
+    ]
+  },
+  {
+    "id": 75,
+    "category": "Comédies US & UK",
+    "question": "Sous les traits de quel animal sympathique se cache le terrible monstre de Caerbannog ?",
+    "answer": "un lapin",
+    "accept": [
+      "un lapin"
+    ]
+  },
+  {
+    "id": 76,
+    "category": "Comédies US & UK",
+    "question": "Dans « Sacré Graal », quelle est la couleur préférée du chevalier Lancelot ?",
+    "answer": "le bleu",
+    "accept": [
+      "le bleu"
+    ]
+  },
+  {
+    "id": 77,
+    "category": "Comédies US & UK",
+    "question": "Dans « Sacré Graal », quel animal pourrait expliquer la présence de noix de coco en Angleterre de l'âge sombre ?",
+    "answer": "une hirondelle",
+    "accept": [
+      "une hirondelle"
+    ]
+  },
+  {
+    "id": 78,
+    "category": "Comédies US & UK",
+    "question": "Dans « Les trois amigos », lors de la traversée du désert, que contient la gourde de Ned ?",
+    "answer": "du sable",
+    "accept": [
+      "du sable"
+    ]
+  },
+  {
+    "id": 79,
+    "category": "Comédies US & UK",
+    "question": "Dans « Les trois amigos », de quel animal les amigos se nourrissent-ils lors de leur nuit à la belle étoile ?",
+    "answer": "des chauves-souris",
+    "accept": [
+      "des chauves-souris"
+    ],
+    "keywords": [
+      [
+        "chauve souris",
+        "chauves souris",
+        "chauvesouris"
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "category": "Comédies US & UK",
+    "question": "Dans « Police Academy », quelle suggestion émet le chef Eric Lassard à l'issue d'une présentation de son académie à ses collègues ?",
+    "answer": "fumer une cigarette",
+    "accept": [
+      "fumer une cigarette"
+    ],
+    "keywords": [
+      [
+        "cigarette",
+        "fumer",
+        "clope"
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "category": "Comédies US & UK",
+    "question": "Quelles sont les deux professions de Roger Murdock dans « Y a-t-il un pilote dans l'avion » ?",
+    "answer": "pilote et basketteur",
+    "accept": [
+      "pilote et basketteur"
+    ],
+    "keywords": [
+      [
+        "pilote",
+        "copilote"
+      ],
+      [
+        "basket",
+        "basketteur",
+        "basketeur",
+        "basketball",
+        "basketball"
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "category": "Comédies US & UK",
+    "question": "Quel est le plat responsable de l'intoxication de presque toutes les personnes à bord de l'avion dans « Y a-t-il un pilote dans l'avion ? »",
+    "answer": "le poisson",
+    "accept": [
+      "le poisson"
+    ]
+  }
+]
