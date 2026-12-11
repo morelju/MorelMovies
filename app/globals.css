@@ -235,3 +235,18 @@ table.board tr.me td { color: var(--text); font-weight: 700; }
 .spacer { flex: 1; }
 .muted { color: var(--muted); }
 .center { text-align: center; }
+
+.bonus-time { font-family: var(--body); font-size: 13px; color: var(--muted); vertical-align: middle; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.chip {
+  font: inherit;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--muted);
+  cursor: pointer;
+}
+.chip.on { border-color: var(--gold); color: var(--text); }

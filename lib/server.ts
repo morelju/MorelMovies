@@ -6,7 +6,7 @@ import questionsData from "@/data/questions.json";
 
 // ---------- Paramètres du jeu ----------
 export const QUESTIONS_PER_GAME = 10;
-export const TIME_LIMIT_S = 20;
+export const TIME_LIMIT_S = 20; // par défaut ; certaines questions ont "time": 30
 const GRACE_MS = 1500; // marge réseau
 const BASE_POINTS = 100;
 const SPEED_BONUS = 100;
@@ -20,15 +20,25 @@ export type Question = {
   keywords?: string[][];
   min?: number;
   range?: [number, number];
+  time?: number;
 };
 export const QUESTIONS = questionsData as unknown as Question[];
 export const byId = (id: number) => QUESTIONS.find((q) => q.id === id);
 
-export function points(remainingMs: number): number {
-  const r = Math.max(0, Math.min(1, remainingMs / (TIME_LIMIT_S * 1000)));
+export const limitS = (q: Question) => q.time ?? TIME_LIMIT_S;
+
+export function points(remainingMs: number, limitSeconds: number): number {
+  const r = Math.max(0, Math.min(1, remainingMs / (limitSeconds * 1000)));
   return Math.round(BASE_POINTS + SPEED_BONUS * r);
 }
-export const timeLimitMs = () => TIME_LIMIT_S * 1000 + GRACE_MS;
+export const timeLimitMs = (limitSeconds: number) => limitSeconds * 1000 + GRACE_MS;
+
+export const ALL = "Toutes catégories";
+export function categories(): { name: string; count: number }[] {
+  const counts = new Map<string, number>();
+  for (const q of QUESTIONS) counts.set(q.category, (counts.get(q.category) ?? 0) + 1);
+  return [...counts].map(([name, count]) => ({ name, count }));
+}
 
 // ---------- Jetons signés ----------
 function secret(): string {
@@ -91,10 +101,13 @@ export type Game = {
   t: number | null; // début de la question en cours (ms)
   s: number; // score
   c: number; // bonnes réponses
+  m: string; // catégorie jouée (ou "Toutes catégories")
 };
 
-export function newGame(pseudo: string): Game {
-  const pool = [...QUESTIONS];
+export function newGame(pseudo: string, category: string): Game {
+  const known = QUESTIONS.some((q) => q.category === category);
+  const mode = known ? category : ALL;
+  const pool = QUESTIONS.filter((q) => mode === ALL || q.category === mode);
   for (let k = pool.length - 1; k > 0; k--) {
     const j = Math.floor(Math.random() * (k + 1));
     [pool[k], pool[j]] = [pool[j], pool[k]];
@@ -107,6 +120,7 @@ export function newGame(pseudo: string): Game {
     t: null,
     s: 0,
     c: 0,
+    m: mode,
   };
 }
 

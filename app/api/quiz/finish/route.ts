@@ -9,10 +9,10 @@ export async function POST(req: Request) {
   }
   let saved = false;
   try {
-    await saveScore(game, "questions");
+    await saveScore(game, game.m ?? "Toutes catégories");
     saved = !!process.env.DATABASE_URL;
   } catch (e) {
     console.error(e);
   }
-  return NextResponse.json({ score: game.s, correct: game.c, total: game.ids.length, saved });
+  return NextResponse.json({ mode: game.m, score: game.s, correct: game.c, total: game.ids.length, saved });
 }

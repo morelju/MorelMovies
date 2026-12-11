@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { byId, sign, verify, getPseudo, type Game, TIME_LIMIT_S } from "@/lib/server";
+import { byId, sign, verify, getPseudo, limitS, type Game } from "@/lib/server";
 
 // Affiche la question en cours et démarre son chrono (une seule fois).
 export async function POST(req: Request) {
@@ -13,7 +13,8 @@ export async function POST(req: Request) {
   const now = Date.now();
   if (game.t === null) game.t = now;
   const q = byId(game.ids[game.i])!;
-  const remainingMs = Math.max(0, TIME_LIMIT_S * 1000 - (now - game.t));
+  const limit = limitS(q);
+  const remainingMs = Math.max(0, limit * 1000 - (now - game.t));
 
   return NextResponse.json({
     token: sign(game),
@@ -21,5 +22,6 @@ export async function POST(req: Request) {
     category: q.category,
     question: q.question,
     remainingMs,
+    timeLimit: limit,
   });
 }

@@ -2,13 +2,27 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-type Screen = "loading" | "login" | "home" | "play" | "results" | "board" | "clips";
+type Screen = "loading" | "login" | "home" | "pick" | "play" | "board" | "clips";
+
+type Cat = { name: string; count: number };
+const ALL = "Toutes catégories";
+
+const ICONS: Record<string, string> = {
+  [ALL]: "🎲",
+  "Mel Brooks": "🤡",
+  "Spielberg & Lucas": "🦈",
+  "Films US": "🇺🇸",
+  "Films français": "🥖",
+  Belmondo: "🕶️",
+  "Louis de Funès": "😤",
+};
 
 type Current = {
   index: number;
   category: string;
   question: string;
   remainingMs: number;
+  timeLimit: number;
 };
 
 type Result = {
@@ -37,6 +51,7 @@ export default function Home() {
   const [screen, setScreen] = useState<Screen>("loading");
   const [pseudo, setPseudo] = useState<string | null>(null);
   const [gameKey, setGameKey] = useState(0);
+  const [category, setCategory] = useState(ALL);
 
   useEffect(() => {
     fetch("/api/me")
@@ -78,8 +93,28 @@ export default function Home() {
         />
       )}
       {screen === "home" && <Menu go={setScreen} />}
-      {screen === "play" && <Game key={gameKey} pseudo={pseudo!} onQuit={() => setScreen("home")} onBoard={() => setScreen("board")} onReplay={() => setGameKey((k) => k + 1)} />}
-      {screen === "board" && <Board pseudo={pseudo} onBack={() => setScreen("home")} />}
+      {screen === "pick" && (
+        <Pick
+          onPick={(c) => {
+            setCategory(c);
+            setGameKey((k) => k + 1);
+            setScreen("play");
+          }}
+          onBack={() => setScreen("home")}
+        />
+      )}
+      {screen === "play" && (
+        <Game
+          key={gameKey}
+          pseudo={pseudo!}
+          category={category}
+          onQuit={() => setScreen("home")}
+          onBoard={() => setScreen("board")}
+          onReplay={() => setGameKey((k) => k + 1)}
+          onChange={() => setScreen("pick")}
+        />
+      )}
+      {screen === "board" && <Board pseudo={pseudo} initial={category} onBack={() => setScreen("home")} />}
       {screen === "clips" && <Clips onBack={() => setScreen("home")} />}
     </main>
   );
@@ -135,11 +170,11 @@ function Menu({ go }: { go: (s: Screen) => void }) {
       </h1>
       <p className="lead">Tape ta réponse le plus vite possible : plus tu es rapide, plus tu marques de points.</p>
       <div className="stack">
-        <button className="card" onClick={() => go("play")}>
+        <button className="card" onClick={() => go("pick")}>
           <span className="icon">🎬</span>
           <div>
             <strong>Questions</strong>
-            <span>10 questions au hasard · 20 secondes chacune</span>
+            <span>10 questions au hasard · 20 à 30 secondes chacune</span>
           </div>
         </button>
         <button className="card" onClick={() => go("clips")}>
@@ -163,16 +198,58 @@ function Menu({ go }: { go: (s: Screen) => void }) {
   );
 }
 
+function useCategories() {
+  const [data, setData] = useState<{ all: Cat; categories: Cat[] } | null>(null);
+  useEffect(() => {
+    fetch("/api/categories")
+      .then((r) => r.json())
+      .then(setData)
+      .catch(() => setData(null));
+  }, []);
+  return data;
+}
+
+function Pick({ onPick, onBack }: { onPick: (c: string) => void; onBack: () => void }) {
+  const data = useCategories();
+  return (
+    <>
+      <h2>Choisis ta catégorie</h2>
+      <p className="lead">10 questions tirées au hasard dans la catégorie choisie.</p>
+      {!data && <p className="muted">Chargement…</p>}
+      {data && (
+        <div className="stack">
+          {[data.all, ...data.categories].map((c) => (
+            <button key={c.name} className="card" onClick={() => onPick(c.name)}>
+              <span className="icon">{ICONS[c.name] ?? "🎬"}</span>
+              <div>
+                <strong>{c.name}</strong>
+                <span>{c.count} questions</span>
+              </div>
+            </button>
+          ))}
+        </div>
+      )}
+      <button className="btn ghost" onClick={onBack} style={{ marginTop: 24 }}>
+        Retour
+      </button>
+    </>
+  );
+}
+
 function Game({
   pseudo,
+  category,
   onQuit,
   onBoard,
   onReplay,
+  onChange,
 }: {
   pseudo: string;
+  category: string;
   onQuit: () => void;
   onBoard: () => void;
   onReplay: () => void;
+  onChange: () => void;
 }) {
   const [token, setToken] = useState<string | null>(null);
   const [total, setTotal] = useState(10);
@@ -199,6 +276,7 @@ function Game({
       const d = await post<Current & { token: string }>("/api/quiz/question", { token: tk });
       setToken(d.token);
       setCurrent(d);
+      setLimit(d.timeLimit);
       setAnswer("");
       setResult(null);
       sending.current = false;
@@ -211,14 +289,13 @@ function Game({
   }, []);
 
   useEffect(() => {
-    post<{ token: string; total: number; timeLimit: number }>("/api/quiz/start")
+    post<{ token: string; total: number }>("/api/quiz/start", { category })
       .then((d) => {
         setTotal(d.total);
-        setLimit(d.timeLimit);
         loadQuestion(d.token);
       })
       .catch((e) => setError(e.message));
-  }, [loadQuestion]);
+  }, [loadQuestion, category]);
 
   const submit = useCallback(async () => {
     if (sending.current || !tokenRef.current) return;
@@ -283,7 +360,10 @@ function Game({
           <div className={`timer ${low ? "low" : ""}`}>
             <div style={{ width: `${pct}%` }} />
           </div>
-          <div className={`seconds ${low ? "low" : ""}`}>{seconds}s</div>
+          <div className={`seconds ${low ? "low" : ""}`}>
+            {limit > 20 && <span className="bonus-time">temps long · </span>}
+            {seconds}s
+          </div>
         </>
       )}
 
@@ -344,7 +424,10 @@ function Game({
                 {final.correct} bonne{final.correct > 1 ? "s" : ""} réponse{final.correct > 1 ? "s" : ""} sur {final.total}
               </p>
               <button className="btn" onClick={onReplay}>
-                Rejouer
+                Rejouer ({category})
+              </button>
+              <button className="btn ghost" onClick={onChange}>
+                Changer de catégorie
               </button>
               <button className="btn ghost" onClick={onBoard}>
                 Voir le classement
@@ -366,20 +449,32 @@ function Game({
   );
 }
 
-function Board({ pseudo, onBack }: { pseudo: string | null; onBack: () => void }) {
+function Board({ pseudo, initial, onBack }: { pseudo: string | null; initial: string; onBack: () => void }) {
+  const cats = useCategories();
+  const [mode, setMode] = useState(initial);
   const [data, setData] = useState<{ enabled: boolean; rows: Row[] } | null>(null);
 
   useEffect(() => {
-    fetch("/api/leaderboard")
+    setData(null);
+    fetch(`/api/leaderboard?mode=${encodeURIComponent(mode)}`)
       .then((r) => r.json())
       .then(setData)
       .catch(() => setData({ enabled: false, rows: [] }));
-  }, []);
+  }, [mode]);
 
   return (
     <>
-      <h2>🏆 Classement — Questions</h2>
+      <h2>🏆 Classement</h2>
       <p className="lead">Meilleur score de chaque joueur.</p>
+      {cats && (
+        <div className="chips">
+          {[cats.all, ...cats.categories].map((c) => (
+            <button key={c.name} className={`chip ${c.name === mode ? "on" : ""}`} onClick={() => setMode(c.name)}>
+              {ICONS[c.name] ?? "🎬"} {c.name}
+            </button>
+          ))}
+        </div>
+      )}
       {!data && <p className="muted">Chargement…</p>}
       {data && !data.enabled && <p className="muted">Le classement n&apos;est pas encore activé.</p>}
       {data?.enabled && data.rows.length === 0 && <p className="muted">Aucune partie pour l&apos;instant. À toi l&apos;honneur !</p>}

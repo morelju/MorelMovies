@@ -6,10 +6,10 @@ Un blind test cinéma à jouer entre amis, sur téléphone ou sur ordinateur.
 
 1. On ouvre le site et on entre **son pseudo** et le **code d'accès** commun.
 2. On choisit un jeu :
-   - **Questions** : 10 questions tirées au hasard, **20 secondes** pour taper sa réponse.
+   - **Questions** : on choisit une catégorie (ou toutes), puis 10 questions tirées au hasard. **20 secondes** pour taper sa réponse, **30 secondes** pour les « complétez la réplique » et « citez-en au moins… ».
    - **Extraits sonores** : un extrait de musique ou de dialogue, **10 secondes** pour trouver le film. *(en construction)*
 3. Bonne réponse = **100 points**, plus un **bonus de vitesse** pouvant aller jusqu'à 100 points. Mauvaise réponse ou temps écoulé : 0.
-4. Le **classement** garde le meilleur score de chaque joueur.
+4. Le **classement** garde le meilleur score de chaque joueur, catégorie par catégorie.
 
 Pas besoin d'écrire la réponse parfaitement : les majuscules, les accents, les articles (« le », « la »…) et les petites fautes de frappe sont tolérés.
 
@@ -20,6 +20,7 @@ Tout se trouve dans le fichier `data/questions.json`. Chaque question contient :
 - `answer` : la réponse montrée au joueur ;
 - `accept` : les réponses acceptées (variantes, titre original…) ;
 - `keywords` *(facultatif)* : les mots-clés suffisants pour valider une réponse longue ;
+- `time` *(facultatif)* : 30 pour donner 30 secondes au lieu de 20 ;
 - `min` *(facultatif)* : pour les questions « citez-en au moins 3 », le nombre de bonnes réponses exigées.
 
 Il y a aujourd'hui **684 questions** en six catégories : Mel Brooks, Spielberg & Lucas, Films US, Films français, Belmondo et Louis de Funès.

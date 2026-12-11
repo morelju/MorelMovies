@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { isCorrect } from "@/lib/matching";
-import { byId, sign, verify, getPseudo, points, timeLimitMs, type Game, TIME_LIMIT_S } from "@/lib/server";
+import { byId, sign, verify, getPseudo, points, timeLimitMs, limitS, type Game } from "@/lib/server";
 
 export async function POST(req: Request) {
   const { token, answer } = await req.json().catch(() => ({}));
@@ -10,9 +10,10 @@ export async function POST(req: Request) {
   }
   const q = byId(game.ids[game.i])!;
   const elapsed = Date.now() - game.t;
-  const timedOut = elapsed > timeLimitMs();
+  const limit = limitS(q);
+  const timedOut = elapsed > timeLimitMs(limit);
   const correct = !timedOut && isCorrect(String(answer ?? "").slice(0, 200), q);
-  const gained = correct ? points(TIME_LIMIT_S * 1000 - elapsed) : 0;
+  const gained = correct ? points(limit * 1000 - elapsed, limit) : 0;
 
   game.s += gained;
   game.c += correct ? 1 : 0;
