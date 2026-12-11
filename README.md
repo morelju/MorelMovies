@@ -23,7 +23,7 @@ Tout se trouve dans le fichier `data/questions.json`. Chaque question contient :
 - `time` *(facultatif)* : 30 pour donner 30 secondes au lieu de 20 ;
 - `min` *(facultatif)* : pour les questions « citez-en au moins 3 », le nombre de bonnes réponses exigées.
 
-Il y a aujourd'hui **684 questions** en six catégories : Mel Brooks, Spielberg & Lucas, Films US, Films français, Belmondo et Louis de Funès.
+Il y a aujourd'hui **900 questions**, 150 par catégorie : Mel Brooks, Spielberg & Lucas, Films US, Films français, Belmondo et Louis de Funès.
 
 Une fois le fichier modifié sur GitHub, le site se met à jour tout seul en une minute environ.
 

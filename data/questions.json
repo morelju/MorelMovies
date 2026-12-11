@@ -9545,5 +9545,3053 @@
         "polnareff"
       ]
     ]
+  },
+  {
+    "id": 2000,
+    "category": "Mel Brooks",
+    "question": "Dans « Frankenstein Junior », sur quelle chanson d'Irving Berlin Frederick et la créature font-ils un numéro de claquettes ?",
+    "answer": "« Puttin' on the Ritz »",
+    "accept": [
+      "Puttin' on the Ritz"
+    ],
+    "keywords": [
+      [
+        "ritz"
+      ]
+    ]
+  },
+  {
+    "id": 2001,
+    "category": "Mel Brooks",
+    "question": "Quel personnage Gene Wilder joue-t-il dans « Le shérif est en prison » ?",
+    "answer": "Jim, le « Waco Kid »",
+    "accept": [
+      "Jim, le « Waco Kid"
+    ],
+    "keywords": [
+      [
+        "waco",
+        "kid"
+      ]
+    ]
+  },
+  {
+    "id": 2002,
+    "category": "Mel Brooks",
+    "question": "Qui joue Bart, le shérif noir, dans « Le shérif est en prison » ?",
+    "answer": "Cleavon Little",
+    "accept": [
+      "Cleavon Little"
+    ],
+    "keywords": [
+      [
+        "cleavon",
+        "little"
+      ]
+    ]
+  },
+  {
+    "id": 2003,
+    "category": "Mel Brooks",
+    "question": "Quel humoriste afro-américain a coécrit le scénario de « Le shérif est en prison » ?",
+    "answer": "Richard Pryor",
+    "accept": [
+      "Richard Pryor"
+    ],
+    "keywords": [
+      [
+        "pryor"
+      ]
+    ]
+  },
+  {
+    "id": 2004,
+    "category": "Mel Brooks",
+    "question": "Dans « Les Producteurs » (1968), qui joue le producteur Max Bialystock ?",
+    "answer": "Zero Mostel",
+    "accept": [
+      "Zero Mostel"
+    ],
+    "keywords": [
+      [
+        "mostel"
+      ]
+    ]
+  },
+  {
+    "id": 2005,
+    "category": "Mel Brooks",
+    "question": "Dans « Les Producteurs », quel est le plan de Bialystock et Bloom pour s'enrichir ?",
+    "answer": "Monter le pire spectacle possible pour qu'il fasse un flop",
+    "accept": [
+      "Monter le pire spectacle possible pour qu'il fasse un flop"
+    ],
+    "keywords": [
+      [
+        "flop",
+        "four",
+        "bide",
+        "echec",
+        "echouer",
+        "pire",
+        "catastrophe"
+      ]
+    ]
+  },
+  {
+    "id": 2006,
+    "category": "Mel Brooks",
+    "question": "Dans « La folle histoire de l'espace », quel petit sage aux grandes oreilles Mel Brooks joue-t-il, en plus du président Esbrouf ?",
+    "answer": "Yaourt (Yogurt)",
+    "accept": [
+      "Yaourt"
+    ],
+    "keywords": [
+      [
+        "yaourt",
+        "yogurt",
+        "yoghourt"
+      ]
+    ]
+  },
+  {
+    "id": 2007,
+    "category": "Mel Brooks",
+    "question": "Dans « La folle histoire de l'espace », comment s'appelle la parodie de « la Force » ?",
+    "answer": "Le Schwartz",
+    "accept": [
+      "Le Schwartz"
+    ],
+    "keywords": [
+      [
+        "schwartz",
+        "swartz",
+        "schwarz"
+      ]
+    ]
+  },
+  {
+    "id": 2008,
+    "category": "Mel Brooks",
+    "question": "Dans « La folle histoire de l'espace », quel acteur joue Casque noir ?",
+    "answer": "Rick Moranis",
+    "accept": [
+      "Rick Moranis"
+    ],
+    "keywords": [
+      [
+        "moranis"
+      ]
+    ]
+  },
+  {
+    "id": 2009,
+    "category": "Mel Brooks",
+    "question": "Dans « La folle histoire de l'espace », quel acteur joue Berk (Barf en VO), le compagnon mi-homme mi-chien de Yop Solo ?",
+    "answer": "John Candy",
+    "accept": [
+      "John Candy"
+    ],
+    "keywords": [
+      [
+        "candy"
+      ]
+    ]
+  },
+  {
+    "id": 2010,
+    "category": "Mel Brooks",
+    "question": "Dans « Sacré Robin des Bois » (1993), qui joue Robin des Bois ?",
+    "answer": "Cary Elwes",
+    "accept": [
+      "Cary Elwes"
+    ],
+    "keywords": [
+      [
+        "elwes"
+      ]
+    ]
+  },
+  {
+    "id": 2011,
+    "category": "Mel Brooks",
+    "question": "Quel film avec Kevin Costner, sorti deux ans plus tôt, « Sacré Robin des Bois » parodie-t-il ?",
+    "answer": "Robin des Bois, prince des voleurs",
+    "accept": [
+      "Robin des Bois, prince des voleurs",
+      "Robin Hood: Prince of Thieves"
+    ],
+    "keywords": [
+      [
+        "prince des voleurs",
+        "prince of thieves"
+      ]
+    ]
+  },
+  {
+    "id": 2012,
+    "category": "Mel Brooks",
+    "question": "Mel Brooks fait partie des rares artistes à avoir remporté un Oscar, un Emmy, un Grammy et un Tony : vrai ou faux ?",
+    "answer": "Vrai",
+    "accept": [
+      "Vrai",
+      "oui",
+      "true"
+    ]
+  },
+  {
+    "id": 2013,
+    "category": "Mel Brooks",
+    "question": "Quel film d'horreur de David Cronenberg (1986), avec Jeff Goldblum, a été produit par la société de Mel Brooks ?",
+    "answer": "La Mouche",
+    "accept": [
+      "La Mouche",
+      "The Fly"
+    ],
+    "keywords": [
+      [
+        "mouche",
+        "the fly"
+      ]
+    ]
+  },
+  {
+    "id": 2014,
+    "category": "Mel Brooks",
+    "question": "Dans « Frankenstein Junior », quel acteur joue la créature ?",
+    "answer": "Peter Boyle",
+    "accept": [
+      "Peter Boyle"
+    ],
+    "keywords": [
+      [
+        "boyle"
+      ]
+    ]
+  },
+  {
+    "id": 2015,
+    "category": "Spielberg & Lucas",
+    "question": "Quel surnom l'équipe de tournage avait-elle donné au requin mécanique des « Dents de la mer » ?",
+    "answer": "Bruce",
+    "accept": [
+      "Bruce"
+    ]
+  },
+  {
+    "id": 2016,
+    "category": "Spielberg & Lucas",
+    "question": "Comment s'appelle l'île où se déroulent « Les Dents de la mer » ?",
+    "answer": "Amity",
+    "accept": [
+      "Amity"
+    ]
+  },
+  {
+    "id": 2017,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « Les Dents de la mer », que dit le chef Brody en voyant le requin pour la première fois ?",
+    "answer": "« Il va nous falloir un plus gros bateau »",
+    "accept": [
+      "Il va nous falloir un plus gros bateau"
+    ],
+    "keywords": [
+      [
+        "bateau",
+        "boat"
+      ]
+    ]
+  },
+  {
+    "id": 2018,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « E.T. », avec quels bonbons Elliott attire-t-il E.T. ?",
+    "answer": "Des Reese's Pieces",
+    "accept": [
+      "Reese's Pieces",
+      "bonbons"
+    ],
+    "keywords": [
+      [
+        "reese",
+        "pieces",
+        "bonbon",
+        "bonbons",
+        "smarties",
+        "m m s"
+      ]
+    ]
+  },
+  {
+    "id": 2019,
+    "category": "Spielberg & Lucas",
+    "question": "Complétez la célèbre phrase d'E.T. : « E.T. … maison »",
+    "answer": "Téléphone",
+    "accept": [
+      "Téléphone"
+    ],
+    "keywords": [
+      [
+        "telephone",
+        "telephoner"
+      ]
+    ],
+    "time": 30
+  },
+  {
+    "id": 2020,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « Jurassic Park », qui joue le mathématicien Ian Malcolm ?",
+    "answer": "Jeff Goldblum",
+    "accept": [
+      "Jeff Goldblum"
+    ],
+    "keywords": [
+      [
+        "goldblum"
+      ]
+    ]
+  },
+  {
+    "id": 2021,
+    "category": "Spielberg & Lucas",
+    "question": "Qui a écrit le roman « Jurassic Park » ?",
+    "answer": "Michael Crichton",
+    "accept": [
+      "Michael Crichton"
+    ],
+    "keywords": [
+      [
+        "crichton"
+      ]
+    ]
+  },
+  {
+    "id": 2022,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « Jurassic Park », quel acteur joue John Hammond, le créateur du parc ?",
+    "answer": "Richard Attenborough",
+    "accept": [
+      "Richard Attenborough"
+    ],
+    "keywords": [
+      [
+        "attenborough"
+      ]
+    ]
+  },
+  {
+    "id": 2023,
+    "category": "Spielberg & Lucas",
+    "question": "De quels animaux Indiana Jones a-t-il la phobie ?",
+    "answer": "Les serpents",
+    "accept": [
+      "Les serpents"
+    ],
+    "keywords": [
+      [
+        "serpent",
+        "serpents"
+      ]
+    ]
+  },
+  {
+    "id": 2024,
+    "category": "Spielberg & Lucas",
+    "question": "Qui joue le père d'Indiana Jones dans « La Dernière Croisade » ?",
+    "answer": "Sean Connery",
+    "accept": [
+      "Sean Connery"
+    ],
+    "keywords": [
+      [
+        "connery"
+      ]
+    ]
+  },
+  {
+    "id": 2025,
+    "category": "Spielberg & Lucas",
+    "question": "Au début du « Temple maudit », quelle chanson de Cole Porter Willie chante-t-elle en chinois ?",
+    "answer": "« Anything Goes »",
+    "accept": [
+      "Anything Goes"
+    ],
+    "keywords": [
+      [
+        "anything goes"
+      ]
+    ]
+  },
+  {
+    "id": 2026,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « Il faut sauver le soldat Ryan », combien de frères de James Ryan sont morts au combat ?",
+    "answer": "3",
+    "accept": [
+      "3",
+      "trois"
+    ]
+  },
+  {
+    "id": 2027,
+    "category": "Spielberg & Lucas",
+    "question": "Quel film de Spielberg (1985) adapte le roman d'Alice Walker sur une femme noire dans le Sud des États-Unis ?",
+    "answer": "La Couleur pourpre",
+    "accept": [
+      "La Couleur pourpre",
+      "The Color Purple"
+    ],
+    "keywords": [
+      [
+        "pourpre",
+        "purple"
+      ]
+    ]
+  },
+  {
+    "id": 2028,
+    "category": "Spielberg & Lucas",
+    "question": "Quel film de Spielberg (1997) raconte la révolte d'Africains captifs à bord d'un navire négrier ?",
+    "answer": "Amistad",
+    "accept": [
+      "Amistad"
+    ]
+  },
+  {
+    "id": 2029,
+    "category": "Spielberg & Lucas",
+    "question": "Dans quel film de Spielberg (2001) un enfant robot rêve-t-il de devenir un vrai petit garçon ?",
+    "answer": "A.I. Intelligence artificielle",
+    "accept": [
+      "A.I.",
+      "AI",
+      "Intelligence artificielle"
+    ],
+    "keywords": [
+      [
+        "intelligence artificielle"
+      ]
+    ]
+  },
+  {
+    "id": 2030,
+    "category": "Spielberg & Lucas",
+    "question": "Quel acteur joue le président Lincoln dans le film de Spielberg (2012) ?",
+    "answer": "Daniel Day-Lewis",
+    "accept": [
+      "Daniel Day-Lewis"
+    ],
+    "keywords": [
+      [
+        "day lewis",
+        "daylewis"
+      ]
+    ]
+  },
+  {
+    "id": 2031,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « Arrête-moi si tu peux », qui joue le faussaire Frank Abagnale Jr ?",
+    "answer": "Leonardo DiCaprio",
+    "accept": [
+      "Leonardo DiCaprio"
+    ],
+    "keywords": [
+      [
+        "dicaprio",
+        "di caprio"
+      ]
+    ]
+  },
+  {
+    "id": 2032,
+    "category": "Spielberg & Lucas",
+    "question": "Quel film de Spielberg (2018) se déroule en grande partie dans l'univers virtuel de l'OASIS ?",
+    "answer": "Ready Player One",
+    "accept": [
+      "Ready Player One"
+    ],
+    "keywords": [
+      [
+        "ready player"
+      ]
+    ]
+  },
+  {
+    "id": 2033,
+    "category": "Spielberg & Lucas",
+    "question": "Quel film de Spielberg (2022) s'inspire de sa propre enfance ?",
+    "answer": "The Fabelmans",
+    "accept": [
+      "The Fabelmans"
+    ],
+    "keywords": [
+      [
+        "fabelman",
+        "fabelmans"
+      ]
+    ]
+  },
+  {
+    "id": 2034,
+    "category": "Spielberg & Lucas",
+    "question": "Sur quelle planète désertique Luke Skywalker a-t-il grandi ?",
+    "answer": "Tatooine",
+    "accept": [
+      "Tatooine"
+    ]
+  },
+  {
+    "id": 2035,
+    "category": "Spielberg & Lucas",
+    "question": "Quel acteur joue Han Solo ?",
+    "answer": "Harrison Ford",
+    "accept": [
+      "Harrison Ford"
+    ],
+    "keywords": [
+      [
+        "ford"
+      ]
+    ]
+  },
+  {
+    "id": 2036,
+    "category": "Spielberg & Lucas",
+    "question": "Quel petit maître Jedi forme Luke Skywalker sur la planète Dagobah ?",
+    "answer": "Yoda",
+    "accept": [
+      "Yoda"
+    ]
+  },
+  {
+    "id": 2037,
+    "category": "Spielberg & Lucas",
+    "question": "En quelle année sort le premier « La Guerre des étoiles » ?",
+    "answer": "1977",
+    "accept": [
+      "1977"
+    ]
+  },
+  {
+    "id": 2038,
+    "category": "Spielberg & Lucas",
+    "question": "Quel film de George Lucas (1973) raconte une dernière nuit d'été de jeunes Californiens au début des années 60 ?",
+    "answer": "American Graffiti",
+    "accept": [
+      "American Graffiti"
+    ],
+    "keywords": [
+      [
+        "graffiti"
+      ]
+    ]
+  },
+  {
+    "id": 2039,
+    "category": "Spielberg & Lucas",
+    "question": "Quel est le premier long métrage de George Lucas, un film de science-fiction sorti en 1971 ?",
+    "answer": "THX 1138",
+    "accept": [
+      "THX 1138",
+      "THX"
+    ],
+    "keywords": [
+      [
+        "thx"
+      ]
+    ]
+  },
+  {
+    "id": 2040,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « L'Empire contre-attaque », quelle révélation Dark Vador fait-il à Luke ?",
+    "answer": "« Je suis ton père »",
+    "accept": [
+      "Je suis ton père"
+    ],
+    "keywords": [
+      [
+        "pere",
+        "father"
+      ]
+    ]
+  },
+  {
+    "id": 2041,
+    "category": "Spielberg & Lucas",
+    "question": "Quel chasseur de primes livre Han Solo, figé dans la carbonite, à Jabba le Hutt ?",
+    "answer": "Boba Fett",
+    "accept": [
+      "Boba Fett"
+    ],
+    "keywords": [
+      [
+        "boba",
+        "fett"
+      ]
+    ]
+  },
+  {
+    "id": 2042,
+    "category": "Spielberg & Lucas",
+    "question": "Dans « Rencontres du troisième type », combien de notes compte la mélodie qui sert à communiquer avec les extraterrestres ?",
+    "answer": "5",
+    "accept": [
+      "5",
+      "cinq"
+    ]
+  },
+  {
+    "id": 2043,
+    "category": "Films US",
+    "question": "Dans « Retour vers le futur », à quelle vitesse la DeLorean doit-elle rouler pour voyager dans le temps ?",
+    "answer": "88 miles à l'heure",
+    "accept": [
+      "88 miles à l'heure"
+    ],
+    "keywords": [
+      [
+        "88"
+      ]
+    ]
+  },
+  {
+    "id": 2044,
+    "category": "Films US",
+    "question": "Dans « Retour vers le futur », de quelle puissance le convecteur temporel a-t-il besoin ?",
+    "answer": "1,21 gigawatt",
+    "accept": [
+      "1,21 gigawatt"
+    ],
+    "keywords": [
+      [
+        "gigawatt",
+        "gigawatts",
+        "1 21",
+        "121"
+      ]
+    ]
+  },
+  {
+    "id": 2045,
+    "category": "Films US",
+    "question": "Quel acteur joue Doc Brown dans « Retour vers le futur » ?",
+    "answer": "Christopher Lloyd",
+    "accept": [
+      "Christopher Lloyd"
+    ],
+    "keywords": [
+      [
+        "lloyd"
+      ]
+    ]
+  },
+  {
+    "id": 2046,
+    "category": "Films US",
+    "question": "À la fin de « SOS Fantômes », quel monstre géant marche sur New York ?",
+    "answer": "Le bonhomme en guimauve (Stay Puft Marshmallow Man)",
+    "accept": [
+      "Le bonhomme en guimauve"
+    ],
+    "keywords": [
+      [
+        "guimauve",
+        "marshmallow",
+        "chamallow",
+        "stay puft",
+        "bibendum"
+      ]
+    ]
+  },
+  {
+    "id": 2047,
+    "category": "Films US",
+    "question": "Quel acteur joue le Dr Peter Venkman dans « SOS Fantômes » ?",
+    "answer": "Bill Murray",
+    "accept": [
+      "Bill Murray"
+    ],
+    "keywords": [
+      [
+        "murray"
+      ]
+    ]
+  },
+  {
+    "id": 2048,
+    "category": "Films US",
+    "question": "Dans « Un jour sans fin », quelle fête Phil Connors revit-il chaque jour ?",
+    "answer": "Le jour de la marmotte",
+    "accept": [
+      "Le jour de la marmotte"
+    ],
+    "keywords": [
+      [
+        "marmotte",
+        "groundhog"
+      ]
+    ]
+  },
+  {
+    "id": 2049,
+    "category": "Films US",
+    "question": "Dans « Un jour sans fin », quelle chanson réveille Phil chaque matin ?",
+    "answer": "« I Got You Babe » (Sonny & Cher)",
+    "accept": [
+      "I Got You Babe"
+    ],
+    "keywords": [
+      [
+        "i got you babe",
+        "got you babe",
+        "sonny"
+      ]
+    ]
+  },
+  {
+    "id": 2050,
+    "category": "Films US",
+    "question": "Quelle est la dernière réplique de « Certains l'aiment chaud » ?",
+    "answer": "« Personne n'est parfait » (Nobody's perfect)",
+    "accept": [
+      "Personne n'est parfait"
+    ],
+    "keywords": [
+      [
+        "parfait",
+        "perfect"
+      ]
+    ]
+  },
+  {
+    "id": 2051,
+    "category": "Films US",
+    "question": "Qui a réalisé « Certains l'aiment chaud » ?",
+    "answer": "Billy Wilder",
+    "accept": [
+      "Billy Wilder"
+    ],
+    "keywords": [
+      [
+        "wilder"
+      ]
+    ]
+  },
+  {
+    "id": 2052,
+    "category": "Films US",
+    "question": "Dans « Certains l'aiment chaud », de quel instrument joue Jerry (Jack Lemmon) dans l'orchestre de femmes ?",
+    "answer": "La contrebasse",
+    "accept": [
+      "La contrebasse"
+    ],
+    "keywords": [
+      [
+        "contrebasse",
+        "basse"
+      ]
+    ]
+  },
+  {
+    "id": 2053,
+    "category": "Films US",
+    "question": "Dans « Le Dictateur », comment s'appelle le dictateur joué par Chaplin ?",
+    "answer": "Adenoid Hynkel",
+    "accept": [
+      "Adenoid Hynkel"
+    ],
+    "keywords": [
+      [
+        "hynkel"
+      ]
+    ]
+  },
+  {
+    "id": 2054,
+    "category": "Films US",
+    "question": "Dans « Les Temps modernes », dans quoi Charlot se fait-il avaler à l'usine ?",
+    "answer": "Les engrenages d'une machine",
+    "accept": [
+      "Les engrenages d'une machine"
+    ],
+    "keywords": [
+      [
+        "engrenage",
+        "engrenages",
+        "rouage",
+        "rouages",
+        "machine"
+      ]
+    ]
+  },
+  {
+    "id": 2055,
+    "category": "Films US",
+    "question": "Dans « The Big Lebowski », comment se fait appeler Jeffrey Lebowski ?",
+    "answer": "Le Duc (The Dude)",
+    "accept": [
+      "Le Duc"
+    ],
+    "keywords": [
+      [
+        "duc",
+        "dude"
+      ]
+    ]
+  },
+  {
+    "id": 2056,
+    "category": "Films US",
+    "question": "Quel cocktail le Duc boit-il sans arrêt dans « The Big Lebowski » ?",
+    "answer": "Le White Russian",
+    "accept": [
+      "Le White Russian"
+    ],
+    "keywords": [
+      [
+        "white russian",
+        "russe blanc"
+      ]
+    ]
+  },
+  {
+    "id": 2057,
+    "category": "Films US",
+    "question": "Qui a réalisé « The Big Lebowski » et « Fargo » ?",
+    "answer": "Les frères Coen",
+    "accept": [
+      "Les frères Coen"
+    ],
+    "keywords": [
+      [
+        "coen"
+      ]
+    ]
+  },
+  {
+    "id": 2058,
+    "category": "Films US",
+    "question": "Dans « Fargo », dans quelle machine l'un des tueurs fait-il disparaître un corps ?",
+    "answer": "Une broyeuse à bois",
+    "accept": [
+      "Une broyeuse à bois"
+    ],
+    "keywords": [
+      [
+        "broyeuse",
+        "broyeur",
+        "dechiqueteuse",
+        "dechiqueteur"
+      ]
+    ]
+  },
+  {
+    "id": 2059,
+    "category": "Films US",
+    "question": "Dans « Madame Doubtfire », qui se déguise en vieille gouvernante pour voir ses enfants ?",
+    "answer": "Robin Williams",
+    "accept": [
+      "Robin Williams"
+    ],
+    "keywords": [
+      [
+        "williams"
+      ]
+    ]
+  },
+  {
+    "id": 2060,
+    "category": "Films US",
+    "question": "Dans « Maman, j'ai raté l'avion », où la famille McCallister part-elle en vacances ?",
+    "answer": "À Paris",
+    "accept": [
+      "À Paris"
+    ],
+    "keywords": [
+      [
+        "paris"
+      ]
+    ]
+  },
+  {
+    "id": 2061,
+    "category": "Films US",
+    "question": "Dans « Quand Harry rencontre Sally », dans quel restaurant new-yorkais Sally simule-t-elle un orgasme ?",
+    "answer": "Chez Katz's Delicatessen",
+    "accept": [
+      "Chez Katz's Delicatessen"
+    ],
+    "keywords": [
+      [
+        "katz"
+      ]
+    ]
+  },
+  {
+    "id": 2062,
+    "category": "Films US",
+    "question": "Que commande la cliente voisine après la fausse scène d'orgasme de « Quand Harry rencontre Sally » ?",
+    "answer": "« La même chose qu'elle »",
+    "accept": [
+      "La même chose qu'elle"
+    ],
+    "keywords": [
+      [
+        "meme chose"
+      ]
+    ]
+  },
+  {
+    "id": 2063,
+    "category": "Films US",
+    "question": "Dans « Le Parrain », que trouve le producteur Jack Woltz dans son lit ?",
+    "answer": "La tête de son cheval",
+    "accept": [
+      "La tête de son cheval"
+    ],
+    "keywords": [
+      [
+        "cheval"
+      ]
+    ]
+  },
+  {
+    "id": 2064,
+    "category": "Films US",
+    "question": "Qui joue Vito Corleone dans « Le Parrain » (1972) ?",
+    "answer": "Marlon Brando",
+    "accept": [
+      "Marlon Brando"
+    ],
+    "keywords": [
+      [
+        "brando"
+      ]
+    ]
+  },
+  {
+    "id": 2065,
+    "category": "Films US",
+    "question": "Selon la mère de Forrest Gump, à quoi ressemble la vie ?",
+    "answer": "À une boîte de chocolats",
+    "accept": [
+      "À une boîte de chocolats"
+    ],
+    "keywords": [
+      [
+        "chocolat",
+        "chocolats"
+      ]
+    ]
+  },
+  {
+    "id": 2066,
+    "category": "Films US",
+    "question": "Dans « Forrest Gump », à quel sport Forrest devient-il champion jusqu'en Chine ?",
+    "answer": "Le ping-pong",
+    "accept": [
+      "Le ping-pong"
+    ],
+    "keywords": [
+      [
+        "ping pong",
+        "pingpong",
+        "tennis de table"
+      ]
+    ]
+  },
+  {
+    "id": 2067,
+    "category": "Films US",
+    "question": "Dans « Les Évadés », comment Andy Dufresne s'échappe-t-il de prison ?",
+    "answer": "Par un tunnel caché derrière son poster, puis par les égouts",
+    "accept": [
+      "Par un tunnel caché derrière son poster, puis par les égouts"
+    ],
+    "keywords": [
+      [
+        "tunnel",
+        "poster",
+        "affiche",
+        "egout",
+        "egouts",
+        "canalisation",
+        "canalisations"
+      ]
+    ]
+  },
+  {
+    "id": 2068,
+    "category": "Films US",
+    "question": "Dans « Pulp Fiction », comment appelle-t-on un Quarter Pounder with Cheese en France, selon Vincent ?",
+    "answer": "Un Royal Cheese",
+    "accept": [
+      "Un Royal Cheese"
+    ],
+    "keywords": [
+      [
+        "royal cheese",
+        "royale"
+      ]
+    ]
+  },
+  {
+    "id": 2069,
+    "category": "Films US",
+    "question": "Dans « Pulp Fiction », sur quelle chanson de Chuck Berry Mia et Vincent dansent-ils ?",
+    "answer": "« You Never Can Tell »",
+    "accept": [
+      "You Never Can Tell"
+    ],
+    "keywords": [
+      [
+        "never can tell",
+        "c est la vie"
+      ]
+    ]
+  },
+  {
+    "id": 2070,
+    "category": "Films US",
+    "question": "Dans « Y a-t-il un pilote dans l'avion ? », quel acteur joue le Dr Rumack (« Et ne m'appelez pas Shirley ! ») ?",
+    "answer": "Leslie Nielsen",
+    "accept": [
+      "Leslie Nielsen"
+    ],
+    "keywords": [
+      [
+        "nielsen"
+      ]
+    ]
+  },
+  {
+    "id": 2071,
+    "category": "Films US",
+    "question": "Dans « Y a-t-il un pilote dans l'avion ? », comment s'appelle le pilote automatique gonflable ?",
+    "answer": "Otto",
+    "accept": [
+      "Otto"
+    ]
+  },
+  {
+    "id": 2072,
+    "category": "Films US",
+    "question": "Dans « Le Magicien d'Oz », comment s'appelle le chien de Dorothy ?",
+    "answer": "Toto",
+    "accept": [
+      "Toto"
+    ]
+  },
+  {
+    "id": 2073,
+    "category": "Films US",
+    "question": "Dans « Casablanca », quel acteur joue Rick Blaine ?",
+    "answer": "Humphrey Bogart",
+    "accept": [
+      "Humphrey Bogart"
+    ],
+    "keywords": [
+      [
+        "bogart"
+      ]
+    ]
+  },
+  {
+    "id": 2074,
+    "category": "Films US",
+    "question": "Dans « Casablanca », comment s'appelle le pianiste à qui l'on demande de rejouer « As Time Goes By » ?",
+    "answer": "Sam",
+    "accept": [
+      "Sam"
+    ]
+  },
+  {
+    "id": 2075,
+    "category": "Films US",
+    "question": "Dans « La Mélodie du bonheur », combien d'enfants a le capitaine von Trapp ?",
+    "answer": "7",
+    "accept": [
+      "7",
+      "sept"
+    ]
+  },
+  {
+    "id": 2076,
+    "category": "Films US",
+    "question": "Dans « Mary Poppins », quel acteur joue Bert, le ramoneur ?",
+    "answer": "Dick Van Dyke",
+    "accept": [
+      "Dick Van Dyke"
+    ],
+    "keywords": [
+      [
+        "van dyke",
+        "vandyke"
+      ]
+    ]
+  },
+  {
+    "id": 2077,
+    "category": "Films US",
+    "question": "Dans « Top Gun », quel est l'indicatif du pilote joué par Tom Cruise ?",
+    "answer": "Maverick",
+    "accept": [
+      "Maverick"
+    ]
+  },
+  {
+    "id": 2078,
+    "category": "Films US",
+    "question": "Dans « Rocky », quelles marches célèbres Rocky monte-t-il en courant ?",
+    "answer": "Celles du musée d'art de Philadelphie",
+    "accept": [
+      "Celles du musée d'art de Philadelphie"
+    ],
+    "keywords": [
+      [
+        "philadelphie",
+        "philadelphia",
+        "musee"
+      ]
+    ]
+  },
+  {
+    "id": 2079,
+    "category": "Films US",
+    "question": "Qui a réalisé « Le Bon, la Brute et le Truand » ?",
+    "answer": "Sergio Leone",
+    "accept": [
+      "Sergio Leone"
+    ],
+    "keywords": [
+      [
+        "leone"
+      ]
+    ]
+  },
+  {
+    "id": 2080,
+    "category": "Films US",
+    "question": "Quelle réplique Travis Bickle lance-t-il à son miroir dans « Taxi Driver » ?",
+    "answer": "« You talkin' to me? » (C'est à moi que tu parles ?)",
+    "accept": [
+      "You talkin' to me?"
+    ],
+    "keywords": [
+      [
+        "talkin",
+        "talking",
+        "parles"
+      ]
+    ]
+  },
+  {
+    "id": 2081,
+    "category": "Films US",
+    "question": "Dans « Le Silence des agneaux », qui joue Hannibal Lecter ?",
+    "answer": "Anthony Hopkins",
+    "accept": [
+      "Anthony Hopkins"
+    ],
+    "keywords": [
+      [
+        "hopkins"
+      ]
+    ]
+  },
+  {
+    "id": 2082,
+    "category": "Films US",
+    "question": "Dans « Shining », quelle phrase Jack Torrance tape-t-il à la machine des centaines de fois ?",
+    "answer": "« All work and no play makes Jack a dull boy »",
+    "accept": [
+      "All work and no play makes Jack a dull boy"
+    ],
+    "keywords": [
+      [
+        "all work",
+        "dull boy",
+        "no play"
+      ]
+    ]
+  },
+  {
+    "id": 2083,
+    "category": "Films US",
+    "question": "Dans « Shining » (le film), quel est le numéro de la chambre interdite ?",
+    "answer": "237",
+    "accept": [
+      "237"
+    ]
+  },
+  {
+    "id": 2084,
+    "category": "Films US",
+    "question": "Dans « Ghost », que façonnent Sam et Molly dans la célèbre scène romantique ?",
+    "answer": "Une poterie, sur un tour de potier",
+    "accept": [
+      "Une poterie, sur un tour de potier"
+    ],
+    "keywords": [
+      [
+        "poterie",
+        "potier",
+        "argile",
+        "vase"
+      ]
+    ]
+  },
+  {
+    "id": 2085,
+    "category": "Films US",
+    "question": "Complétez la réplique de « Dirty Dancing » : « On ne laisse pas Bébé… »",
+    "answer": "« … dans un coin »",
+    "accept": [
+      "dans un coin"
+    ],
+    "keywords": [
+      [
+        "coin"
+      ]
+    ],
+    "time": 30
+  },
+  {
+    "id": 2086,
+    "category": "Films US",
+    "question": "Dans « Les hommes préfèrent les blondes », quelle chanson Marilyn Monroe chante-t-elle sur les diamants ?",
+    "answer": "« Diamonds Are a Girl's Best Friend »",
+    "accept": [
+      "Diamonds Are a Girl's Best Friend"
+    ],
+    "keywords": [
+      [
+        "diamonds",
+        "diamond",
+        "diamants"
+      ]
+    ]
+  },
+  {
+    "id": 2087,
+    "category": "Films US",
+    "question": "Dans « Men in Black », quel appareil sert à effacer la mémoire des témoins ?",
+    "answer": "Le neuralyzer",
+    "accept": [
+      "Le neuralyzer"
+    ],
+    "keywords": [
+      [
+        "neuralyzer",
+        "neuraliseur",
+        "neuralizer",
+        "flash"
+      ]
+    ]
+  },
+  {
+    "id": 2088,
+    "category": "Films US",
+    "question": "Dans « Matrix », quelle pilule Neo choisit-il ?",
+    "answer": "La rouge",
+    "accept": [
+      "La rouge"
+    ],
+    "keywords": [
+      [
+        "rouge",
+        "red"
+      ]
+    ]
+  },
+  {
+    "id": 2089,
+    "category": "Films US",
+    "question": "Dans « Austin Powers », comment s'appelle le méchant chauve en VF ?",
+    "answer": "Le Docteur Denfer (Dr. Evil)",
+    "accept": [
+      "Le Docteur Denfer"
+    ],
+    "keywords": [
+      [
+        "denfer",
+        "evil"
+      ]
+    ]
+  },
+  {
+    "id": 2090,
+    "category": "Films US",
+    "question": "Dans « The Mask », quel acteur joue Stanley Ipkiss ?",
+    "answer": "Jim Carrey",
+    "accept": [
+      "Jim Carrey"
+    ],
+    "keywords": [
+      [
+        "carrey"
+      ]
+    ]
+  },
+  {
+    "id": 2091,
+    "category": "Films US",
+    "question": "Quel est le métier d'Ace Ventura ?",
+    "answer": "Détective pour animaux",
+    "accept": [
+      "Détective pour animaux"
+    ],
+    "keywords": [
+      [
+        "animaux",
+        "animal",
+        "animalier"
+      ]
+    ]
+  },
+  {
+    "id": 2092,
+    "category": "Films US",
+    "question": "Dans « The Blues Brothers », quel chanteur de soul joue le révérend qui « illumine » Jake ?",
+    "answer": "James Brown",
+    "accept": [
+      "James Brown"
+    ],
+    "keywords": [
+      [
+        "james brown"
+      ]
+    ]
+  },
+  {
+    "id": 2093,
+    "category": "Films US",
+    "question": "Dans « Un fauteuil pour deux », qui joue le mendiant qui devient courtier à Wall Street ?",
+    "answer": "Eddie Murphy",
+    "accept": [
+      "Eddie Murphy"
+    ],
+    "keywords": [
+      [
+        "murphy"
+      ]
+    ]
+  },
+  {
+    "id": 2094,
+    "category": "Films US",
+    "question": "Dans « Le Flic de Beverly Hills », comment s'appelle le policier de Detroit joué par Eddie Murphy ?",
+    "answer": "Axel Foley",
+    "accept": [
+      "Axel Foley"
+    ],
+    "keywords": [
+      [
+        "axel",
+        "foley"
+      ]
+    ]
+  },
+  {
+    "id": 2095,
+    "category": "Films US",
+    "question": "Combien de fois faut-il prononcer le nom de Beetlejuice pour le faire apparaître ?",
+    "answer": "3",
+    "accept": [
+      "3",
+      "trois"
+    ]
+  },
+  {
+    "id": 2096,
+    "category": "Films US",
+    "question": "Qui a réalisé « Edward aux mains d'argent » ?",
+    "answer": "Tim Burton",
+    "accept": [
+      "Tim Burton"
+    ],
+    "keywords": [
+      [
+        "burton"
+      ]
+    ]
+  },
+  {
+    "id": 2097,
+    "category": "Films US",
+    "question": "Dans « La Folle Journée de Ferris Bueller », quelle voiture de collection les jeunes empruntent-ils au père de Cameron ?",
+    "answer": "Une Ferrari (250 GT California)",
+    "accept": [
+      "Une Ferrari"
+    ],
+    "keywords": [
+      [
+        "ferrari"
+      ]
+    ]
+  },
+  {
+    "id": 2098,
+    "category": "Films US",
+    "question": "Quel enfant star joue aux côtés de Chaplin dans « Le Kid » (1921) ?",
+    "answer": "Jackie Coogan",
+    "accept": [
+      "Jackie Coogan"
+    ],
+    "keywords": [
+      [
+        "coogan"
+      ]
+    ]
+  },
+  {
+    "id": 2099,
+    "category": "Films US",
+    "question": "Quels frères comiques jouent dans « La Soupe au canard » (1933) ?",
+    "answer": "Les Marx Brothers",
+    "accept": [
+      "Les Marx Brothers"
+    ],
+    "keywords": [
+      [
+        "marx"
+      ]
+    ]
+  },
+  {
+    "id": 2100,
+    "category": "Films US",
+    "question": "Quel acteur joue Maximus dans « Gladiator » ?",
+    "answer": "Russell Crowe",
+    "accept": [
+      "Russell Crowe"
+    ],
+    "keywords": [
+      [
+        "crowe"
+      ]
+    ]
+  },
+  {
+    "id": 2101,
+    "category": "Films US",
+    "question": "Qui a réalisé « Le Loup de Wall Street » ?",
+    "answer": "Martin Scorsese",
+    "accept": [
+      "Martin Scorsese"
+    ],
+    "keywords": [
+      [
+        "scorsese"
+      ]
+    ]
+  },
+  {
+    "id": 2102,
+    "category": "Films US",
+    "question": "Dans quelle ville se déroule l'enterrement de vie de garçon qui tourne mal dans « Very Bad Trip » ?",
+    "answer": "Las Vegas",
+    "accept": [
+      "Las Vegas"
+    ],
+    "keywords": [
+      [
+        "vegas"
+      ]
+    ]
+  },
+  {
+    "id": 2103,
+    "category": "Films US",
+    "question": "Quels frères réalisateurs signent « Mary à tout prix » et « Dumb and Dumber » ?",
+    "answer": "Les frères Farrelly",
+    "accept": [
+      "Les frères Farrelly"
+    ],
+    "keywords": [
+      [
+        "farrelly",
+        "farelly"
+      ]
+    ]
+  },
+  {
+    "id": 2104,
+    "category": "Films US",
+    "question": "Dans « Toy Story », comment s'appelle le cowboy ?",
+    "answer": "Woody",
+    "accept": [
+      "Woody"
+    ]
+  },
+  {
+    "id": 2105,
+    "category": "Films US",
+    "question": "Dans « Le Roi lion », quelle expression signifie « pas de soucis » ?",
+    "answer": "Hakuna Matata",
+    "accept": [
+      "Hakuna Matata"
+    ],
+    "keywords": [
+      [
+        "hakuna"
+      ]
+    ]
+  },
+  {
+    "id": 2106,
+    "category": "Films US",
+    "question": "Dans « Psychose », comment s'appelle le motel ?",
+    "answer": "Le Bates Motel",
+    "accept": [
+      "Le Bates Motel"
+    ],
+    "keywords": [
+      [
+        "bates"
+      ]
+    ]
+  },
+  {
+    "id": 2107,
+    "category": "Films US",
+    "question": "Dans « Fenêtre sur cour », pourquoi le photographe joué par James Stewart est-il cloué chez lui ?",
+    "answer": "Il a une jambe cassée (dans le plâtre)",
+    "accept": [
+      "Il a une jambe cassée"
+    ],
+    "keywords": [
+      [
+        "jambe",
+        "platre"
+      ]
+    ]
+  },
+  {
+    "id": 2108,
+    "category": "Films US",
+    "question": "Dans « Maman, j'ai raté l'avion », comment s'appelle le petit garçon oublié par sa famille ?",
+    "answer": "Kevin McCallister",
+    "accept": [
+      "Kevin McCallister"
+    ],
+    "keywords": [
+      [
+        "kevin"
+      ]
+    ]
+  },
+  {
+    "id": 2109,
+    "category": "Films français",
+    "question": "Dans « Le Dîner de cons », comment s'appelle le personnage joué par Jacques Villeret ?",
+    "answer": "François Pignon",
+    "accept": [
+      "François Pignon"
+    ],
+    "keywords": [
+      [
+        "pignon"
+      ]
+    ]
+  },
+  {
+    "id": 2110,
+    "category": "Films français",
+    "question": "Dans « Le Dîner de cons », quel est le passe-temps de Pignon ?",
+    "answer": "Les maquettes en allumettes",
+    "accept": [
+      "Les maquettes en allumettes"
+    ],
+    "keywords": [
+      [
+        "allumette",
+        "allumettes",
+        "maquette",
+        "maquettes"
+      ]
+    ]
+  },
+  {
+    "id": 2111,
+    "category": "Films français",
+    "question": "Dans « Le Dîner de cons », qui joue Pierre Brochant ?",
+    "answer": "Thierry Lhermitte",
+    "accept": [
+      "Thierry Lhermitte"
+    ],
+    "keywords": [
+      [
+        "lhermitte"
+      ]
+    ]
+  },
+  {
+    "id": 2112,
+    "category": "Films français",
+    "question": "Dans « Le Dîner de cons », comment s'appelle le contrôleur fiscal joué par Daniel Prévost ?",
+    "answer": "Lucien Cheval",
+    "accept": [
+      "Lucien Cheval"
+    ],
+    "keywords": [
+      [
+        "cheval"
+      ]
+    ]
+  },
+  {
+    "id": 2113,
+    "category": "Films français",
+    "question": "Dans « Les Visiteurs », comment s'appelle l'écuyer de Godefroy de Montmirail ?",
+    "answer": "Jacquouille la Fripouille",
+    "accept": [
+      "Jacquouille la Fripouille"
+    ],
+    "keywords": [
+      [
+        "jacquouille",
+        "jacquouillle"
+      ]
+    ]
+  },
+  {
+    "id": 2114,
+    "category": "Films français",
+    "question": "Dans « Les Visiteurs », qui joue Godefroy de Montmirail ?",
+    "answer": "Jean Reno",
+    "accept": [
+      "Jean Reno"
+    ],
+    "keywords": [
+      [
+        "reno"
+      ]
+    ]
+  },
+  {
+    "id": 2115,
+    "category": "Films français",
+    "question": "De quel siècle viennent Godefroy et Jacquouille dans « Les Visiteurs » ?",
+    "answer": "Du XIIe siècle (1123)",
+    "accept": [
+      "Du XIIe siècle"
+    ],
+    "keywords": [
+      [
+        "12",
+        "12e",
+        "12eme",
+        "xii",
+        "xiie",
+        "douzieme",
+        "1123"
+      ]
+    ]
+  },
+  {
+    "id": 2116,
+    "category": "Films français",
+    "question": "Dans « Bienvenue chez les Ch'tis », dans quelle ville du Nord Philippe Abrams est-il muté ?",
+    "answer": "Bergues",
+    "accept": [
+      "Bergues"
+    ]
+  },
+  {
+    "id": 2117,
+    "category": "Films français",
+    "question": "Dans « Bienvenue chez les Ch'tis », quel est le métier de Philippe Abrams ?",
+    "answer": "Directeur de bureau de poste",
+    "accept": [
+      "Directeur de bureau de poste"
+    ],
+    "keywords": [
+      [
+        "poste"
+      ]
+    ]
+  },
+  {
+    "id": 2118,
+    "category": "Films français",
+    "question": "Qui a réalisé « Bienvenue chez les Ch'tis » ?",
+    "answer": "Dany Boon",
+    "accept": [
+      "Dany Boon"
+    ],
+    "keywords": [
+      [
+        "boon"
+      ]
+    ]
+  },
+  {
+    "id": 2119,
+    "category": "Films français",
+    "question": "Qui joue Driss dans « Intouchables » ?",
+    "answer": "Omar Sy",
+    "accept": [
+      "Omar Sy"
+    ],
+    "keywords": [
+      [
+        "omar"
+      ]
+    ]
+  },
+  {
+    "id": 2120,
+    "category": "Films français",
+    "question": "Dans « La Cité de la peur », quelle danse les héros lancent-ils dans une soirée ?",
+    "answer": "La Carioca",
+    "accept": [
+      "La Carioca"
+    ],
+    "keywords": [
+      [
+        "carioca"
+      ]
+    ]
+  },
+  {
+    "id": 2121,
+    "category": "Films français",
+    "question": "Dans « La Cité de la peur », quel film d'horreur Odile Deray doit-elle promouvoir ?",
+    "answer": "« Red is Dead »",
+    "accept": [
+      "Red is Dead"
+    ],
+    "keywords": [
+      [
+        "red is dead"
+      ]
+    ]
+  },
+  {
+    "id": 2122,
+    "category": "Films français",
+    "question": "Dans « La Cité de la peur », dans quel festival se déroule l'action ?",
+    "answer": "Le festival de Cannes",
+    "accept": [
+      "Le festival de Cannes"
+    ],
+    "keywords": [
+      [
+        "cannes"
+      ]
+    ]
+  },
+  {
+    "id": 2123,
+    "category": "Films français",
+    "question": "Dans « La Cité de la peur », comment s'appelle le garde du corps joué par Alain Chabat ?",
+    "answer": "Serge Karamazov",
+    "accept": [
+      "Serge Karamazov"
+    ],
+    "keywords": [
+      [
+        "karamazov"
+      ]
+    ]
+  },
+  {
+    "id": 2124,
+    "category": "Films français",
+    "question": "Qui joue Hubert Bonisseur de La Bath dans « OSS 117 : Le Caire, nid d'espions » ?",
+    "answer": "Jean Dujardin",
+    "accept": [
+      "Jean Dujardin"
+    ],
+    "keywords": [
+      [
+        "dujardin"
+      ]
+    ]
+  },
+  {
+    "id": 2125,
+    "category": "Films français",
+    "question": "En quelle année se déroule « OSS 117 : Le Caire, nid d'espions » ?",
+    "answer": "1955",
+    "accept": [
+      "1955"
+    ]
+  },
+  {
+    "id": 2126,
+    "category": "Films français",
+    "question": "Dans « Le Père Noël est une ordure », quelles pâtisseries bulgares Preskovitch apporte-t-il ?",
+    "answer": "Des doubitchous",
+    "accept": [
+      "Des doubitchous"
+    ],
+    "keywords": [
+      [
+        "doubitchou",
+        "doubitchous"
+      ]
+    ]
+  },
+  {
+    "id": 2127,
+    "category": "Films français",
+    "question": "Dans « Le Père Noël est une ordure », qui joue Félix, le faux Père Noël ?",
+    "answer": "Gérard Jugnot",
+    "accept": [
+      "Gérard Jugnot"
+    ],
+    "keywords": [
+      [
+        "jugnot"
+      ]
+    ]
+  },
+  {
+    "id": 2128,
+    "category": "Films français",
+    "question": "Dans « Les Tontons flingueurs », qui joue Fernand Naudin ?",
+    "answer": "Lino Ventura",
+    "accept": [
+      "Lino Ventura"
+    ],
+    "keywords": [
+      [
+        "ventura"
+      ]
+    ]
+  },
+  {
+    "id": 2129,
+    "category": "Films français",
+    "question": "Qui a écrit les dialogues des « Tontons flingueurs » ?",
+    "answer": "Michel Audiard",
+    "accept": [
+      "Michel Audiard"
+    ],
+    "keywords": [
+      [
+        "audiard"
+      ]
+    ]
+  },
+  {
+    "id": 2130,
+    "category": "Films français",
+    "question": "Dans « Les Tontons flingueurs », dans quelle pièce de la maison se déroule la célèbre scène de beuverie ?",
+    "answer": "La cuisine",
+    "accept": [
+      "La cuisine"
+    ],
+    "keywords": [
+      [
+        "cuisine"
+      ]
+    ]
+  },
+  {
+    "id": 2131,
+    "category": "Films français",
+    "question": "Dans « Les Tontons flingueurs », qui joue Raoul Volfoni ?",
+    "answer": "Bernard Blier",
+    "accept": [
+      "Bernard Blier"
+    ],
+    "keywords": [
+      [
+        "blier"
+      ]
+    ]
+  },
+  {
+    "id": 2132,
+    "category": "Films français",
+    "question": "Complétez la réplique des « Tontons flingueurs » : « Les cons, ça ose tout… »",
+    "answer": "« … c'est même à ça qu'on les reconnaît »",
+    "accept": [
+      "c'est même à ça qu'on les reconnaît"
+    ],
+    "keywords": [
+      [
+        "reconnait",
+        "reconnaît"
+      ]
+    ],
+    "time": 30
+  },
+  {
+    "id": 2133,
+    "category": "Films français",
+    "question": "Dans quel quartier de Paris vit Amélie Poulain ?",
+    "answer": "Montmartre",
+    "accept": [
+      "Montmartre"
+    ]
+  },
+  {
+    "id": 2134,
+    "category": "Films français",
+    "question": "Qui a réalisé « Le Fabuleux Destin d'Amélie Poulain » ?",
+    "answer": "Jean-Pierre Jeunet",
+    "accept": [
+      "Jean-Pierre Jeunet"
+    ],
+    "keywords": [
+      [
+        "jeunet"
+      ]
+    ]
+  },
+  {
+    "id": 2135,
+    "category": "Films français",
+    "question": "Dans « Amélie Poulain », quel objet du jardin de son père voyage autour du monde ?",
+    "answer": "Un nain de jardin",
+    "accept": [
+      "Un nain de jardin"
+    ],
+    "keywords": [
+      [
+        "nain"
+      ]
+    ]
+  },
+  {
+    "id": 2136,
+    "category": "Films français",
+    "question": "Dans « La vérité si je mens ! », dans quel quartier parisien du textile se déroule l'histoire ?",
+    "answer": "Le Sentier",
+    "accept": [
+      "Le Sentier"
+    ],
+    "keywords": [
+      [
+        "sentier"
+      ]
+    ]
+  },
+  {
+    "id": 2137,
+    "category": "Films français",
+    "question": "Dans « Astérix et Obélix : Mission Cléopâtre », qui joue l'architecte Numérobis ?",
+    "answer": "Jamel Debbouze",
+    "accept": [
+      "Jamel Debbouze"
+    ],
+    "keywords": [
+      [
+        "jamel",
+        "debbouze"
+      ]
+    ]
+  },
+  {
+    "id": 2138,
+    "category": "Films français",
+    "question": "Qui a réalisé « Astérix et Obélix : Mission Cléopâtre » ?",
+    "answer": "Alain Chabat",
+    "accept": [
+      "Alain Chabat"
+    ],
+    "keywords": [
+      [
+        "chabat"
+      ]
+    ]
+  },
+  {
+    "id": 2139,
+    "category": "Films français",
+    "question": "Dans « Astérix et Obélix contre César » (1999), qui joue Obélix ?",
+    "answer": "Gérard Depardieu",
+    "accept": [
+      "Gérard Depardieu"
+    ],
+    "keywords": [
+      [
+        "depardieu"
+      ]
+    ]
+  },
+  {
+    "id": 2140,
+    "category": "Films français",
+    "question": "Dans quel pays se trouve le Club des « Bronzés » (1978) ?",
+    "answer": "En Côte d'Ivoire",
+    "accept": [
+      "En Côte d'Ivoire"
+    ],
+    "keywords": [
+      [
+        "cote d ivoire",
+        "ivoire"
+      ]
+    ]
+  },
+  {
+    "id": 2141,
+    "category": "Films français",
+    "question": "Quel acteur joue Popeye dans « Les Bronzés » ?",
+    "answer": "Thierry Lhermitte",
+    "accept": [
+      "Thierry Lhermitte"
+    ],
+    "keywords": [
+      [
+        "lhermitte"
+      ]
+    ]
+  },
+  {
+    "id": 2142,
+    "category": "Films français",
+    "question": "Dans « Les Bronzés font du ski », quel est le métier de Jérôme ?",
+    "answer": "Médecin",
+    "accept": [
+      "Médecin"
+    ],
+    "keywords": [
+      [
+        "medecin",
+        "docteur",
+        "toubib"
+      ]
+    ]
+  },
+  {
+    "id": 2143,
+    "category": "Films français",
+    "question": "Dans quelle station de ski a été tourné « Les Bronzés font du ski » ?",
+    "answer": "Val-d'Isère",
+    "accept": [
+      "Val-d'Isère"
+    ],
+    "keywords": [
+      [
+        "val d isere",
+        "isere"
+      ]
+    ]
+  },
+  {
+    "id": 2144,
+    "category": "Films français",
+    "question": "Quel duo d'acteurs forment le tandem de « La Chèvre », « Les Compères » et « Les Fugitifs » ?",
+    "answer": "Pierre Richard et Gérard Depardieu",
+    "accept": [
+      "Pierre Richard et Gérard Depardieu"
+    ],
+    "keywords": [
+      [
+        "richard"
+      ],
+      [
+        "depardieu"
+      ]
+    ]
+  },
+  {
+    "id": 2145,
+    "category": "Films français",
+    "question": "Qui a réalisé « La Chèvre », « Les Compères » et « Les Fugitifs » ?",
+    "answer": "Francis Veber",
+    "accept": [
+      "Francis Veber"
+    ],
+    "keywords": [
+      [
+        "veber"
+      ]
+    ]
+  },
+  {
+    "id": 2146,
+    "category": "Films français",
+    "question": "Dans « Le Placard », que fait croire François Pignon pour éviter d'être licencié ?",
+    "answer": "Qu'il est homosexuel",
+    "accept": [
+      "Qu'il est homosexuel"
+    ],
+    "keywords": [
+      [
+        "homosexuel",
+        "homo",
+        "gay"
+      ]
+    ]
+  },
+  {
+    "id": 2147,
+    "category": "Films français",
+    "question": "Quel sport pratiquent Jacques Mayol et Enzo Molinari dans « Le Grand Bleu » ?",
+    "answer": "La plongée en apnée",
+    "accept": [
+      "La plongée en apnée"
+    ],
+    "keywords": [
+      [
+        "apnee",
+        "plongee"
+      ]
+    ]
+  },
+  {
+    "id": 2148,
+    "category": "Films français",
+    "question": "Qui a réalisé « Le Grand Bleu » et « Léon » ?",
+    "answer": "Luc Besson",
+    "accept": [
+      "Luc Besson"
+    ],
+    "keywords": [
+      [
+        "besson"
+      ]
+    ]
+  },
+  {
+    "id": 2149,
+    "category": "Films français",
+    "question": "Qui joue le tueur à gages dans « Léon » ?",
+    "answer": "Jean Reno",
+    "accept": [
+      "Jean Reno"
+    ],
+    "keywords": [
+      [
+        "reno"
+      ]
+    ]
+  },
+  {
+    "id": 2150,
+    "category": "Films français",
+    "question": "Qui a réalisé « La Haine » (1995) ?",
+    "answer": "Mathieu Kassovitz",
+    "accept": [
+      "Mathieu Kassovitz"
+    ],
+    "keywords": [
+      [
+        "kassovitz"
+      ]
+    ]
+  },
+  {
+    "id": 2151,
+    "category": "Films français",
+    "question": "Dans « Les Choristes », qui joue le surveillant Clément Mathieu ?",
+    "answer": "Gérard Jugnot",
+    "accept": [
+      "Gérard Jugnot"
+    ],
+    "keywords": [
+      [
+        "jugnot"
+      ]
+    ]
+  },
+  {
+    "id": 2152,
+    "category": "Films français",
+    "question": "Dans « La Cage aux folles » (1978), qui joue Albin, alias Zaza ?",
+    "answer": "Michel Serrault",
+    "accept": [
+      "Michel Serrault"
+    ],
+    "keywords": [
+      [
+        "serrault"
+      ]
+    ]
+  },
+  {
+    "id": 2153,
+    "category": "Films français",
+    "question": "Dans « Les Visiteurs », comment s'appelle le descendant de Jacquouille, propriétaire d'un hôtel ?",
+    "answer": "Jacques-Henri Jacquart",
+    "accept": [
+      "Jacques-Henri Jacquart"
+    ],
+    "keywords": [
+      [
+        "jacquart"
+      ]
+    ]
+  },
+  {
+    "id": 2154,
+    "category": "Films français",
+    "question": "Dans « Un Indien dans la ville », comment s'appelle le fils de Stéphane, élevé en Amazonie ?",
+    "answer": "Mimi-Siku",
+    "accept": [
+      "Mimi-Siku"
+    ],
+    "keywords": [
+      [
+        "mimi siku",
+        "mimisiku"
+      ]
+    ]
+  },
+  {
+    "id": 2155,
+    "category": "Films français",
+    "question": "Dans « Le Prénom », quel prénom provocant Vincent annonce-t-il pour son futur fils ?",
+    "answer": "Adolphe",
+    "accept": [
+      "Adolphe"
+    ],
+    "keywords": [
+      [
+        "adolphe",
+        "adolf"
+      ]
+    ]
+  },
+  {
+    "id": 2156,
+    "category": "Films français",
+    "question": "Dans « Qu'est-ce qu'on a fait au Bon Dieu ? », combien de filles ont les Verneuil ?",
+    "answer": "4",
+    "accept": [
+      "4",
+      "quatre"
+    ]
+  },
+  {
+    "id": 2157,
+    "category": "Films français",
+    "question": "Dans « Les Tuche », où la famille s'installe-t-elle après avoir gagné au loto ?",
+    "answer": "À Monaco",
+    "accept": [
+      "À Monaco"
+    ],
+    "keywords": [
+      [
+        "monaco"
+      ]
+    ]
+  },
+  {
+    "id": 2158,
+    "category": "Films français",
+    "question": "Dans « Brice de Nice », quelle est la passion de Brice ?",
+    "answer": "Le surf (même sans vagues)",
+    "accept": [
+      "Le surf"
+    ],
+    "keywords": [
+      [
+        "surf",
+        "surfeur"
+      ]
+    ]
+  },
+  {
+    "id": 2159,
+    "category": "Films français",
+    "question": "Quelle est la réplique fétiche de Brice de Nice ?",
+    "answer": "« Je t'ai cassé ! »",
+    "accept": [
+      "Je t'ai cassé !"
+    ],
+    "keywords": [
+      [
+        "casse"
+      ]
+    ]
+  },
+  {
+    "id": 2160,
+    "category": "Films français",
+    "question": "Quel groupe de musiciens-comiques joue dans « Les Bidasses en folie » ?",
+    "answer": "Les Charlots",
+    "accept": [
+      "Les Charlots"
+    ],
+    "keywords": [
+      [
+        "charlots",
+        "charlot"
+      ]
+    ]
+  },
+  {
+    "id": 2161,
+    "category": "Films français",
+    "question": "Dans « Jean de Florette », qui joue Ugolin ?",
+    "answer": "Daniel Auteuil",
+    "accept": [
+      "Daniel Auteuil"
+    ],
+    "keywords": [
+      [
+        "auteuil"
+      ]
+    ]
+  },
+  {
+    "id": 2162,
+    "category": "Films français",
+    "question": "Qui est l'auteur de « Jean de Florette » et « Manon des sources » ?",
+    "answer": "Marcel Pagnol",
+    "accept": [
+      "Marcel Pagnol"
+    ],
+    "keywords": [
+      [
+        "pagnol"
+      ]
+    ]
+  },
+  {
+    "id": 2163,
+    "category": "Films français",
+    "question": "Dans « Les Demoiselles de Rochefort », quelle actrice joue la sœur jumelle de Catherine Deneuve (et sa vraie sœur) ?",
+    "answer": "Françoise Dorléac",
+    "accept": [
+      "Françoise Dorléac"
+    ],
+    "keywords": [
+      [
+        "dorleac"
+      ]
+    ]
+  },
+  {
+    "id": 2164,
+    "category": "Films français",
+    "question": "Dans « Les Enfants du paradis », quel célèbre mime joue Jean-Louis Barrault ?",
+    "answer": "Baptiste Debureau",
+    "accept": [
+      "Baptiste Debureau"
+    ],
+    "keywords": [
+      [
+        "debureau",
+        "baptiste"
+      ]
+    ]
+  },
+  {
+    "id": 2165,
+    "category": "Films français",
+    "question": "Comment s'appelle le personnage de Jacques Tati dans « Mon oncle » et « Les Vacances de M. Hulot » ?",
+    "answer": "Monsieur Hulot",
+    "accept": [
+      "Monsieur Hulot"
+    ],
+    "keywords": [
+      [
+        "hulot"
+      ]
+    ]
+  },
+  {
+    "id": 2166,
+    "category": "Films français",
+    "question": "Qui a réalisé « La Grande Illusion » (1937) ?",
+    "answer": "Jean Renoir",
+    "accept": [
+      "Jean Renoir"
+    ],
+    "keywords": [
+      [
+        "renoir"
+      ]
+    ]
+  },
+  {
+    "id": 2167,
+    "category": "Films français",
+    "question": "Dans quelle ville roule le taxi de Daniel dans « Taxi » (1998) ?",
+    "answer": "Marseille",
+    "accept": [
+      "Marseille"
+    ]
+  },
+  {
+    "id": 2168,
+    "category": "Films français",
+    "question": "Quel film d'Étienne Chatiliez (1988) oppose les familles Le Quesnoy et Groseille ?",
+    "answer": "La vie est un long fleuve tranquille",
+    "accept": [
+      "La vie est un long fleuve tranquille"
+    ],
+    "keywords": [
+      [
+        "long fleuve"
+      ]
+    ]
+  },
+  {
+    "id": 2169,
+    "category": "Films français",
+    "question": "Qui a réalisé « Tatie Danielle » ?",
+    "answer": "Étienne Chatiliez",
+    "accept": [
+      "Étienne Chatiliez"
+    ],
+    "keywords": [
+      [
+        "chatiliez"
+      ]
+    ]
+  },
+  {
+    "id": 2170,
+    "category": "Films français",
+    "question": "Qui a réalisé « Le Père Noël est une ordure » et « Les Visiteurs » ?",
+    "answer": "Jean-Marie Poiré",
+    "accept": [
+      "Jean-Marie Poiré"
+    ],
+    "keywords": [
+      [
+        "poire"
+      ]
+    ]
+  },
+  {
+    "id": 2171,
+    "category": "Films français",
+    "question": "Qui a réalisé « Les Bronzés » et « Ridicule » ?",
+    "answer": "Patrice Leconte",
+    "accept": [
+      "Patrice Leconte"
+    ],
+    "keywords": [
+      [
+        "leconte"
+      ]
+    ]
+  },
+  {
+    "id": 2172,
+    "category": "Films français",
+    "question": "Dans « Les Bronzés », comment s'appelle le personnage de Michel Blanc, toujours en quête d'une conquête ?",
+    "answer": "Jean-Claude Dusse",
+    "accept": [
+      "Jean-Claude Dusse"
+    ],
+    "keywords": [
+      [
+        "dusse",
+        "duss"
+      ]
+    ]
+  },
+  {
+    "id": 2173,
+    "category": "Films français",
+    "question": "Qui joue Josette dans « Le Père Noël est une ordure » ?",
+    "answer": "Marie-Anne Chazel",
+    "accept": [
+      "Marie-Anne Chazel"
+    ],
+    "keywords": [
+      [
+        "chazel"
+      ]
+    ]
+  },
+  {
+    "id": 2174,
+    "category": "Belmondo",
+    "question": "Quel est le surnom affectueux de Jean-Paul Belmondo ?",
+    "answer": "Bébel",
+    "accept": [
+      "Bébel"
+    ],
+    "keywords": [
+      [
+        "bebel"
+      ]
+    ]
+  },
+  {
+    "id": 2175,
+    "category": "Belmondo",
+    "question": "En quelle année Jean-Paul Belmondo est-il né ?",
+    "answer": "1933",
+    "accept": [
+      "1933"
+    ]
+  },
+  {
+    "id": 2176,
+    "category": "Belmondo",
+    "question": "En quelle année Jean-Paul Belmondo est-il mort ?",
+    "answer": "2021",
+    "accept": [
+      "2021"
+    ]
+  },
+  {
+    "id": 2177,
+    "category": "Belmondo",
+    "question": "Dans « À bout de souffle », comment s'appelle le personnage de Belmondo ?",
+    "answer": "Michel Poiccard",
+    "accept": [
+      "Michel Poiccard"
+    ],
+    "keywords": [
+      [
+        "poiccard",
+        "poicard"
+      ]
+    ]
+  },
+  {
+    "id": 2178,
+    "category": "Belmondo",
+    "question": "Dans « À bout de souffle », quel journal Patricia (Jean Seberg) vend-elle sur les Champs-Élysées ?",
+    "answer": "Le New York Herald Tribune",
+    "accept": [
+      "Le New York Herald Tribune"
+    ],
+    "keywords": [
+      [
+        "herald",
+        "tribune"
+      ]
+    ]
+  },
+  {
+    "id": 2179,
+    "category": "Belmondo",
+    "question": "À la fin de « Pierrot le fou », avec quoi Ferdinand se fait-il exploser ?",
+    "answer": "Des bâtons de dynamite",
+    "accept": [
+      "Des bâtons de dynamite"
+    ],
+    "keywords": [
+      [
+        "dynamite"
+      ]
+    ]
+  },
+  {
+    "id": 2180,
+    "category": "Belmondo",
+    "question": "Dans « Pierrot le fou », quel est le vrai prénom du personnage que Marianne appelle Pierrot ?",
+    "answer": "Ferdinand",
+    "accept": [
+      "Ferdinand"
+    ]
+  },
+  {
+    "id": 2181,
+    "category": "Belmondo",
+    "question": "Qui a composé « Chi Mai », le thème célèbre du « Professionnel » ?",
+    "answer": "Ennio Morricone",
+    "accept": [
+      "Ennio Morricone"
+    ],
+    "keywords": [
+      [
+        "morricone"
+      ]
+    ]
+  },
+  {
+    "id": 2182,
+    "category": "Belmondo",
+    "question": "Dans « Le Marginal » (1983), quel est le métier du personnage de Belmondo ?",
+    "answer": "Commissaire de police",
+    "accept": [
+      "Commissaire de police"
+    ],
+    "keywords": [
+      [
+        "commissaire",
+        "flic",
+        "policier",
+        "police"
+      ]
+    ]
+  },
+  {
+    "id": 2183,
+    "category": "Belmondo",
+    "question": "Dans « Peur sur la ville », sur quoi Belmondo se tient-il dans une cascade célèbre au-dessus de Paris ?",
+    "answer": "Sur le toit d'une rame de métro (et sous un hélicoptère)",
+    "accept": [
+      "Sur le toit d'une rame de métro"
+    ],
+    "keywords": [
+      [
+        "metro",
+        "helicoptere"
+      ]
+    ]
+  },
+  {
+    "id": 2184,
+    "category": "Belmondo",
+    "question": "Dans quelle ville se déroule « Le Casse » (1971) ?",
+    "answer": "Athènes",
+    "accept": [
+      "Athènes"
+    ],
+    "keywords": [
+      [
+        "athenes"
+      ]
+    ]
+  },
+  {
+    "id": 2185,
+    "category": "Belmondo",
+    "question": "Dans « Le Casse », quelles pierres précieuses la bande de Belmondo dérobe-t-elle ?",
+    "answer": "Des émeraudes",
+    "accept": [
+      "Des émeraudes"
+    ],
+    "keywords": [
+      [
+        "emeraude",
+        "emeraudes"
+      ]
+    ]
+  },
+  {
+    "id": 2186,
+    "category": "Belmondo",
+    "question": "Dans « Un singe en hiver », comment s'appelle la petite ville normande où se déroule le film ?",
+    "answer": "Tigreville",
+    "accept": [
+      "Tigreville"
+    ],
+    "keywords": [
+      [
+        "tigreville",
+        "villerville"
+      ]
+    ]
+  },
+  {
+    "id": 2187,
+    "category": "Belmondo",
+    "question": "Qui a écrit les dialogues d'« Un singe en hiver » ?",
+    "answer": "Michel Audiard",
+    "accept": [
+      "Michel Audiard"
+    ],
+    "keywords": [
+      [
+        "audiard"
+      ]
+    ]
+  },
+  {
+    "id": 2188,
+    "category": "Belmondo",
+    "question": "Dans « L'Homme de Rio », dans quel pays Agnès est-elle emmenée de force ?",
+    "answer": "Le Brésil",
+    "accept": [
+      "Le Brésil"
+    ],
+    "keywords": [
+      [
+        "bresil"
+      ]
+    ]
+  },
+  {
+    "id": 2189,
+    "category": "Belmondo",
+    "question": "Dans « L'Homme de Rio », quel est le statut d'Adrien (Belmondo) au début du film ?",
+    "answer": "Soldat (aviateur) en permission",
+    "accept": [
+      "Soldat (aviateur) en permission"
+    ],
+    "keywords": [
+      [
+        "soldat",
+        "militaire",
+        "aviateur",
+        "permission",
+        "deuxieme classe"
+      ]
+    ]
+  },
+  {
+    "id": 2190,
+    "category": "Belmondo",
+    "question": "Dans « Cartouche », quelle actrice joue Vénus, la compagne de Cartouche ?",
+    "answer": "Claudia Cardinale",
+    "accept": [
+      "Claudia Cardinale"
+    ],
+    "keywords": [
+      [
+        "cardinale"
+      ]
+    ]
+  },
+  {
+    "id": 2191,
+    "category": "Belmondo",
+    "question": "Dans quelle ville se déroule « Borsalino » ?",
+    "answer": "Marseille",
+    "accept": [
+      "Marseille"
+    ]
+  },
+  {
+    "id": 2192,
+    "category": "Belmondo",
+    "question": "Qui a réalisé « Léon Morin, prêtre » (1961), avec Belmondo dans le rôle-titre ?",
+    "answer": "Jean-Pierre Melville",
+    "accept": [
+      "Jean-Pierre Melville"
+    ],
+    "keywords": [
+      [
+        "melville"
+      ]
+    ]
+  },
+  {
+    "id": 2193,
+    "category": "Belmondo",
+    "question": "Quel épisode de la Seconde Guerre mondiale « Week-end à Zuydcoote » raconte-t-il ?",
+    "answer": "L'évacuation de Dunkerque (1940)",
+    "accept": [
+      "L'évacuation de Dunkerque"
+    ],
+    "keywords": [
+      [
+        "dunkerque"
+      ]
+    ]
+  },
+  {
+    "id": 2194,
+    "category": "Belmondo",
+    "question": "Dans « Le Voleur » de Louis Malle (1967), que fait le personnage de Belmondo ?",
+    "answer": "Il cambriole les riches demeures",
+    "accept": [
+      "Il cambriole les riches demeures"
+    ],
+    "keywords": [
+      [
+        "cambriole",
+        "cambrioleur",
+        "cambrioler",
+        "vole",
+        "voleur",
+        "bijoux"
+      ]
+    ]
+  },
+  {
+    "id": 2195,
+    "category": "Belmondo",
+    "question": "Quel film d'Alain Resnais (1974) voit Belmondo incarner un célèbre escroc des années 30 ?",
+    "answer": "Stavisky",
+    "accept": [
+      "Stavisky"
+    ],
+    "keywords": [
+      [
+        "stavisky"
+      ]
+    ]
+  },
+  {
+    "id": 2196,
+    "category": "Belmondo",
+    "question": "Dans « Le Solitaire » (1987), quel est le métier du personnage de Belmondo ?",
+    "answer": "Commissaire de police",
+    "accept": [
+      "Commissaire de police"
+    ],
+    "keywords": [
+      [
+        "commissaire",
+        "flic",
+        "policier",
+        "police"
+      ]
+    ]
+  },
+  {
+    "id": 2197,
+    "category": "Belmondo",
+    "question": "Dans quelle école Belmondo a-t-il étudié la comédie, avec Marielle et Rochefort ?",
+    "answer": "Le Conservatoire national d'art dramatique",
+    "accept": [
+      "Le Conservatoire national d'art dramatique"
+    ],
+    "keywords": [
+      [
+        "conservatoire"
+      ]
+    ]
+  },
+  {
+    "id": 2198,
+    "category": "Belmondo",
+    "question": "Dans « Les Morfalous », que recherchent les légionnaires dans le désert ?",
+    "answer": "De l'or (des lingots)",
+    "accept": [
+      "De l'or"
+    ],
+    "keywords": [
+      [
+        "or",
+        "lingot",
+        "lingots"
+      ]
+    ]
+  },
+  {
+    "id": 2199,
+    "category": "Belmondo",
+    "question": "Dans « Flic ou voyou », quelle est la vraie fonction du commissaire Borowitz ?",
+    "answer": "Il appartient à l'IGS, la « police des polices »",
+    "accept": [
+      "Il appartient à l'IGS, la « police des polices"
+    ],
+    "keywords": [
+      [
+        "igs",
+        "police des polices",
+        "boeuf"
+      ]
+    ]
+  },
+  {
+    "id": 2200,
+    "category": "Belmondo",
+    "question": "Quel réalisateur a dirigé Belmondo dans « Le Professionnel », « Flic ou voyou » et « Le Guignolo » ?",
+    "answer": "Georges Lautner",
+    "accept": [
+      "Georges Lautner"
+    ],
+    "keywords": [
+      [
+        "lautner"
+      ]
+    ]
+  },
+  {
+    "id": 2201,
+    "category": "Belmondo",
+    "question": "Quel réalisateur a dirigé Belmondo dans « L'Homme de Rio », « Cartouche » et « Le Magnifique » ?",
+    "answer": "Philippe de Broca",
+    "accept": [
+      "Philippe de Broca"
+    ],
+    "keywords": [
+      [
+        "broca"
+      ]
+    ]
+  },
+  {
+    "id": 2202,
+    "category": "Belmondo",
+    "question": "Quel film de Jean-Pierre Melville (1963), avec Belmondo, porte un titre argotique désignant un indicateur ?",
+    "answer": "Le Doulos",
+    "accept": [
+      "Le Doulos"
+    ],
+    "keywords": [
+      [
+        "doulos"
+      ]
+    ]
+  },
+  {
+    "id": 2203,
+    "category": "Belmondo",
+    "question": "Dans « Itinéraire d'un enfant gâté », quel était le premier métier de Sam Lion ?",
+    "answer": "Artiste de cirque (trapéziste)",
+    "accept": [
+      "Artiste de cirque"
+    ],
+    "keywords": [
+      [
+        "cirque",
+        "trapeziste",
+        "acrobate",
+        "trapeze"
+      ]
+    ]
+  },
+  {
+    "id": 2204,
+    "category": "Belmondo",
+    "question": "Qui a réalisé « Itinéraire d'un enfant gâté » ?",
+    "answer": "Claude Lelouch",
+    "accept": [
+      "Claude Lelouch"
+    ],
+    "keywords": [
+      [
+        "lelouch"
+      ]
+    ]
+  },
+  {
+    "id": 2205,
+    "category": "Louis de Funès",
+    "question": "Dans « La Grande Vadrouille », quel air sert de signe de reconnaissance au hammam ?",
+    "answer": "« Tea for Two »",
+    "accept": [
+      "Tea for Two"
+    ],
+    "keywords": [
+      [
+        "tea for two"
+      ]
+    ]
+  },
+  {
+    "id": 2206,
+    "category": "Louis de Funès",
+    "question": "Complétez la réplique de Blaze au réveil de Don Salluste : « Il est l'or, monseignor… »",
+    "answer": "« … l'or de se réveiller ! »",
+    "accept": [
+      "l'or de se réveiller !"
+    ],
+    "keywords": [
+      [
+        "reveiller"
+      ]
+    ],
+    "time": 30
+  },
+  {
+    "id": 2207,
+    "category": "Louis de Funès",
+    "question": "Dans « Le Gendarme de Saint-Tropez », comment s'appelle la fille de Cruchot ?",
+    "answer": "Nicole",
+    "accept": [
+      "Nicole"
+    ]
+  },
+  {
+    "id": 2208,
+    "category": "Louis de Funès",
+    "question": "Dans « Les Aventures de Rabbi Jacob », quelle danse de Funès improvise-t-il rue des Rosiers ?",
+    "answer": "Une danse hassidique (juive)",
+    "accept": [
+      "Une danse hassidique"
+    ],
+    "keywords": [
+      [
+        "hassidique",
+        "juive",
+        "juif",
+        "hora"
+      ]
+    ]
+  },
+  {
+    "id": 2209,
+    "category": "Louis de Funès",
+    "question": "Dans « La Soupe aux choux », de quelle planète vient l'extraterrestre ?",
+    "answer": "Oxo",
+    "accept": [
+      "Oxo"
+    ],
+    "keywords": [
+      [
+        "oxo"
+      ]
+    ]
+  },
+  {
+    "id": 2210,
+    "category": "Louis de Funès",
+    "question": "Dans « La Soupe aux choux », comment s'appelle l'extraterrestre joué par Jacques Villeret ?",
+    "answer": "La Denrée",
+    "accept": [
+      "La Denrée"
+    ],
+    "keywords": [
+      [
+        "denree"
+      ]
+    ]
+  },
+  {
+    "id": 2211,
+    "category": "Louis de Funès",
+    "question": "Dans « L'Aile ou la Cuisse », contre quel industriel de la restauration Charles Duchemin se bat-il ?",
+    "answer": "Jacques Tricatel",
+    "accept": [
+      "Jacques Tricatel"
+    ],
+    "keywords": [
+      [
+        "tricatel"
+      ]
+    ]
+  },
+  {
+    "id": 2212,
+    "category": "Louis de Funès",
+    "question": "Dans « Le Corniaud », comment s'appelle le personnage de Bourvil ?",
+    "answer": "Antoine Maréchal",
+    "accept": [
+      "Antoine Maréchal"
+    ],
+    "keywords": [
+      [
+        "marechal"
+      ]
+    ]
+  },
+  {
+    "id": 2213,
+    "category": "Louis de Funès",
+    "question": "Dans « La Grande Vadrouille », quelle actrice joue Juliette, la marionnettiste ?",
+    "answer": "Marie Dubois",
+    "accept": [
+      "Marie Dubois"
+    ],
+    "keywords": [
+      [
+        "dubois"
+      ]
+    ]
+  },
+  {
+    "id": 2214,
+    "category": "Louis de Funès",
+    "question": "Dans quel film Cruchot épouse-t-il Josépha, la veuve d'un colonel ?",
+    "answer": "Le Gendarme se marie",
+    "accept": [
+      "Le Gendarme se marie"
+    ],
+    "keywords": [
+      [
+        "se marie"
+      ]
+    ]
+  },
+  {
+    "id": 2215,
+    "category": "Louis de Funès",
+    "question": "Dans « Le Grand Restaurant », comment s'appelle le patron tyrannique joué par de Funès ?",
+    "answer": "Monsieur Septime",
+    "accept": [
+      "Monsieur Septime"
+    ],
+    "keywords": [
+      [
+        "septime"
+      ]
+    ]
   }
 ]
