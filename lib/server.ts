@@ -18,8 +18,10 @@ export type Question = {
   answer: string;
   accept: string[];
   keywords?: string[][];
+  min?: number;
+  range?: [number, number];
 };
-export const QUESTIONS = questionsData as Question[];
+export const QUESTIONS = questionsData as unknown as Question[];
 export const byId = (id: number) => QUESTIONS.find((q) => q.id === id);
 
 export function points(remainingMs: number): number {

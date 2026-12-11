@@ -5,6 +5,8 @@
 export type Answerable = {
   accept: string[];
   keywords?: string[][];
+  min?: number; // nombre de groupes de mots-clés requis (par défaut : tous)
+  range?: [number, number]; // réponse numérique approximative acceptée
 };
 
 const LEADING_WORDS = new Set([
@@ -27,6 +29,7 @@ export function normalize(input: string): string {
     .replace(/æ/g, "ae")
     .replace(/\./g, "")
     .replace(/[^a-z0-9]+/g, " ")
+    .replace(/([a-z])\1{2,}/g, "$1") // "ouiii" -> "oui"
     .trim();
 }
 
@@ -80,6 +83,9 @@ function asNumber(t: string[]): string[] {
 function matchesWhole(answer: string[], expected: string): boolean {
   const e = tokens(expected);
   if (close(answer.join(" "), e.join(" "))) return true;
+  // Réponse numérique : "42 romans" == "42"
+  const en = asNumber(e).join(" ");
+  if (/^\d+$/.test(en)) return asNumber(answer).find((w) => /^\d+$/.test(w)) === en;
   // "quinze" == "15"
   return asNumber(answer).join(" ") === asNumber(e).join(" ");
 }
@@ -100,11 +106,16 @@ function containsKeyword(answer: string[], keyword: string): boolean {
 export function isCorrect(raw: string, q: Answerable): boolean {
   const answer = tokens(raw ?? "");
   if (!answer.length) return false;
+  if (q.range) {
+    const n = asNumber(answer).find((w) => /^\d+$/.test(w));
+    if (n !== undefined && +n >= q.range[0] && +n <= q.range[1]) return true;
+  }
   if (q.accept.some((a) => matchesWhole(answer, a))) return true;
   if (q.keywords?.length) {
     // On cherche dans la réponse complète (articles compris).
     const all = normalize(raw).split(" ").filter(Boolean);
-    return q.keywords.every((group) => group.some((k) => containsKeyword(all, k)));
+    const found = q.keywords.filter((group) => group.some((k) => containsKeyword(all, k))).length;
+    return found >= (q.min ?? q.keywords.length);
   }
   return false;
 }

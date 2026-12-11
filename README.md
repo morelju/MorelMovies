@@ -19,7 +19,10 @@ Tout se trouve dans le fichier `data/questions.json`. Chaque question contient :
 - `question` : le texte affiché ;
 - `answer` : la réponse montrée au joueur ;
 - `accept` : les réponses acceptées (variantes, titre original…) ;
-- `keywords` *(facultatif)* : les mots-clés suffisants pour valider une réponse longue.
+- `keywords` *(facultatif)* : les mots-clés suffisants pour valider une réponse longue ;
+- `min` *(facultatif)* : pour les questions « citez-en au moins 3 », le nombre de bonnes réponses exigées.
+
+Il y a aujourd'hui **684 questions** en six catégories : Mel Brooks, Spielberg & Lucas, Films US, Films français, Belmondo et Louis de Funès.
 
 Une fois le fichier modifié sur GitHub, le site se met à jour tout seul en une minute environ.
 
