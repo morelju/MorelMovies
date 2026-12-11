@@ -3,10 +3,11 @@ import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";
 import { neon } from "@neondatabase/serverless";
 import questionsData from "@/data/questions.json";
+import { secondsFor } from "@/lib/timing";
 
 // ---------- Paramètres du jeu ----------
 export const QUESTIONS_PER_GAME = 10;
-export const TIME_LIMIT_S = 20; // par défaut ; certaines questions ont "time": 30
+export const TIME_LIMIT_S = 20; // minimum ; voir lib/timing.ts
 const GRACE_MS = 1500; // marge réseau
 const BASE_POINTS = 100;
 const SPEED_BONUS = 100;
@@ -25,7 +26,7 @@ export type Question = {
 export const QUESTIONS = questionsData as unknown as Question[];
 export const byId = (id: number) => QUESTIONS.find((q) => q.id === id);
 
-export const limitS = (q: Question) => q.time ?? TIME_LIMIT_S;
+export const limitS = (q: Question) => secondsFor(q);
 
 export function points(remainingMs: number, limitSeconds: number): number {
   const r = Math.max(0, Math.min(1, remainingMs / (limitSeconds * 1000)));

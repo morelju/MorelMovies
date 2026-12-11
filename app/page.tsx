@@ -361,7 +361,7 @@ function Game({
             <div style={{ width: `${pct}%` }} />
           </div>
           <div className={`seconds ${low ? "low" : ""}`}>
-            {limit > 20 && <span className="bonus-time">temps long · </span>}
+            {limit > 20 && <span className="bonus-time">réponse longue · {limit} s · </span>}
             {seconds}s
           </div>
         </>
