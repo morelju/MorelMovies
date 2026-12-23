@@ -22,9 +22,12 @@ export type Question = {
   min?: number;
   range?: [number, number];
   time?: number;
+  active?: boolean; // false = question retirée du quiz (conservée dans le fichier)
 };
 export const QUESTIONS = questionsData as unknown as Question[];
 export const byId = (id: number) => QUESTIONS.find((q) => q.id === id);
+/** Questions jouables (celles marquées "active": false sont mises de côté). */
+export const ACTIVE = QUESTIONS.filter((q) => q.active !== false);
 
 export const limitS = (q: Question) => secondsFor(q);
 
@@ -37,7 +40,7 @@ export const timeLimitMs = (limitSeconds: number) => limitSeconds * 1000 + GRACE
 export const ALL = "Toutes catégories";
 export function categories(): { name: string; count: number }[] {
   const counts = new Map<string, number>();
-  for (const q of QUESTIONS) counts.set(q.category, (counts.get(q.category) ?? 0) + 1);
+  for (const q of ACTIVE) counts.set(q.category, (counts.get(q.category) ?? 0) + 1);
   return [...counts].map(([name, count]) => ({ name, count }));
 }
 
@@ -112,9 +115,9 @@ export function duelGame(pseudo: string, duelId: string, ids: number[], mode: st
 }
 
 export function newGame(pseudo: string, category: string): Game {
-  const known = QUESTIONS.some((q) => q.category === category);
+  const known = ACTIVE.some((q) => q.category === category);
   const mode = known ? category : ALL;
-  const pool = QUESTIONS.filter((q) => mode === ALL || q.category === mode);
+  const pool = ACTIVE.filter((q) => mode === ALL || q.category === mode);
   for (let k = pool.length - 1; k > 0; k--) {
     const j = Math.floor(Math.random() * (k + 1));
     [pool[k], pool[j]] = [pool[j], pool[k]];

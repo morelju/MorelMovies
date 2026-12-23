@@ -24,6 +24,7 @@ Tout se trouve dans le fichier `data/questions.json`. Chaque question contient :
 - `accept` : les réponses acceptées (variantes, titre original…) ;
 - `keywords` *(facultatif)* : les mots-clés suffisants pour valider une réponse longue ;
 - `time` *(facultatif)* : pour forcer un temps précis (en secondes) au lieu du calcul automatique ;
+- `active` *(facultatif)* : mettre `false` pour retirer une question du quiz sans l'effacer ;
 - `min` *(facultatif)* : pour les questions « citez-en au moins 3 », le nombre de bonnes réponses exigées.
 
 Il y a aujourd'hui **900 questions**, 150 par catégorie : Mel Brooks, Spielberg & Lucas, Films US, Films français, Belmondo et Louis de Funès.

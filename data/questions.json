@@ -12520,5 +12520,885 @@
         "septime"
       ]
     ]
+  },
+  {
+    "id": 3000,
+    "category": "Films US",
+    "question": "Au début de « The Big Lebowski », qu'arrive-t-il au tapis du Duc ?",
+    "answer": "Un voyou urine dessus",
+    "accept": [
+      "Un voyou urine dessus"
+    ],
+    "keywords": [
+      [
+        "urine",
+        "pisse",
+        "pipi",
+        "uriner",
+        "pisser"
+      ]
+    ]
+  },
+  {
+    "id": 3001,
+    "category": "Films US",
+    "question": "À quel sport le Duc, Walter et Donny jouent-ils sans arrêt dans « The Big Lebowski » ?",
+    "answer": "Le bowling",
+    "accept": [
+      "Le bowling"
+    ],
+    "keywords": [
+      [
+        "bowling"
+      ]
+    ]
+  },
+  {
+    "id": 3002,
+    "category": "Films US",
+    "question": "Qui joue le Duc dans « The Big Lebowski » ?",
+    "answer": "Jeff Bridges",
+    "accept": [
+      "Jeff Bridges"
+    ],
+    "keywords": [
+      [
+        "bridges"
+      ]
+    ]
+  },
+  {
+    "id": 3003,
+    "category": "Films US",
+    "question": "Qui joue Walter Sobchak, l'ami vétéran du Duc, dans « The Big Lebowski » ?",
+    "answer": "John Goodman",
+    "accept": [
+      "John Goodman"
+    ],
+    "keywords": [
+      [
+        "goodman"
+      ]
+    ]
+  },
+  {
+    "id": 3004,
+    "category": "Films US",
+    "question": "Dans « The Big Lebowski », comment s'appelle le joueur de bowling en combinaison violette joué par John Turturro ?",
+    "answer": "Jesus Quintana",
+    "accept": [
+      "Jesus Quintana"
+    ],
+    "keywords": [
+      [
+        "jesus",
+        "quintana"
+      ]
+    ]
+  },
+  {
+    "id": 3005,
+    "category": "Films US",
+    "question": "De quelle guerre Walter parle-t-il sans arrêt dans « The Big Lebowski » ?",
+    "answer": "La guerre du Vietnam",
+    "accept": [
+      "La guerre du Vietnam"
+    ],
+    "keywords": [
+      [
+        "vietnam"
+      ]
+    ]
+  },
+  {
+    "id": 3006,
+    "category": "Films US",
+    "question": "Dans « The Big Lebowski », que reçoit-on comme « preuve » de l'enlèvement de Bunny ?",
+    "answer": "Un orteil",
+    "accept": [
+      "Un orteil"
+    ],
+    "keywords": [
+      [
+        "orteil",
+        "doigt de pied"
+      ]
+    ]
+  },
+  {
+    "id": 3007,
+    "category": "Films US",
+    "question": "Dans « The Big Lebowski », que se passe-t-il quand Walter disperse les cendres de Donny ?",
+    "answer": "Le vent les renvoie sur le visage du Duc",
+    "accept": [
+      "Le vent les renvoie sur le visage du Duc"
+    ],
+    "keywords": [
+      [
+        "vent",
+        "visage",
+        "figure",
+        "duc",
+        "dessus"
+      ]
+    ]
+  },
+  {
+    "id": 3008,
+    "category": "Films US",
+    "question": "Qui est le narrateur de « The Big Lebowski », un cow-boy à moustache accoudé au bar ?",
+    "answer": "L'Étranger (The Stranger), joué par Sam Elliott",
+    "accept": [
+      "L'Étranger (The Stranger), joué par Sam Elliott"
+    ],
+    "keywords": [
+      [
+        "etranger",
+        "stranger",
+        "elliott"
+      ]
+    ]
+  },
+  {
+    "id": 3009,
+    "category": "Films US",
+    "question": "Qui réalise « Tonnerre sous les tropiques » et y joue la star Tugg Speedman ?",
+    "answer": "Ben Stiller",
+    "accept": [
+      "Ben Stiller"
+    ],
+    "keywords": [
+      [
+        "stiller"
+      ]
+    ]
+  },
+  {
+    "id": 3010,
+    "category": "Films US",
+    "question": "Dans « Tonnerre sous les tropiques », quel acteur joue Kirk Lazarus, un comédien australien qui se fait teindre la peau pour jouer un sergent noir ?",
+    "answer": "Robert Downey Jr.",
+    "accept": [
+      "Robert Downey Jr."
+    ],
+    "keywords": [
+      [
+        "downey"
+      ]
+    ]
+  },
+  {
+    "id": 3011,
+    "category": "Films US",
+    "question": "Quel acteur méconnaissable joue Les Grossman, le producteur colérique et chauve de « Tonnerre sous les tropiques » ?",
+    "answer": "Tom Cruise",
+    "accept": [
+      "Tom Cruise"
+    ],
+    "keywords": [
+      [
+        "cruise"
+      ]
+    ]
+  },
+  {
+    "id": 3012,
+    "category": "Films US",
+    "question": "Dans « Tonnerre sous les tropiques », sur quelle guerre porte le film que tournent les acteurs ?",
+    "answer": "La guerre du Vietnam",
+    "accept": [
+      "La guerre du Vietnam"
+    ],
+    "keywords": [
+      [
+        "vietnam"
+      ]
+    ]
+  },
+  {
+    "id": 3013,
+    "category": "Films US",
+    "question": "Dans « Tonnerre sous les tropiques », comment s'appelle le film raté où Tugg Speedman jouait un simple d'esprit ?",
+    "answer": "« Simple Jack »",
+    "accept": [
+      "Simple Jack"
+    ],
+    "keywords": [
+      [
+        "simple jack"
+      ]
+    ]
+  },
+  {
+    "id": 3014,
+    "category": "Films US",
+    "question": "Dans « Tonnerre sous les tropiques », de quel trafic vit le gang du Dragon flamboyant qui capture Tugg ?",
+    "answer": "L'héroïne",
+    "accept": [
+      "L'héroïne"
+    ],
+    "keywords": [
+      [
+        "heroine",
+        "drogue"
+      ]
+    ]
+  },
+  {
+    "id": 3015,
+    "category": "Films US",
+    "question": "Robert Downey Jr. a été nommé à l'Oscar du meilleur second rôle pour « Tonnerre sous les tropiques » : vrai ou faux ?",
+    "answer": "Vrai",
+    "accept": [
+      "Vrai",
+      "oui",
+      "true"
+    ]
+  },
+  {
+    "id": 3016,
+    "category": "Films US",
+    "question": "Sur quelle chanson de Ludacris Les Grossman danse-t-il pendant le générique de fin de « Tonnerre sous les tropiques » ?",
+    "answer": "« Get Back »",
+    "accept": [
+      "Get Back"
+    ],
+    "keywords": [
+      [
+        "get back"
+      ]
+    ]
+  },
+  {
+    "id": 3017,
+    "category": "Films US",
+    "question": "Qui joue Zohan dans « Rien que pour vos cheveux » ?",
+    "answer": "Adam Sandler",
+    "accept": [
+      "Adam Sandler"
+    ],
+    "keywords": [
+      [
+        "sandler"
+      ]
+    ]
+  },
+  {
+    "id": 3018,
+    "category": "Films US",
+    "question": "Dans « Rien que pour vos cheveux », quel métier Zohan rêve-t-il d'exercer à New York ?",
+    "answer": "Coiffeur",
+    "accept": [
+      "Coiffeur"
+    ],
+    "keywords": [
+      [
+        "coiffeur",
+        "coiffure"
+      ]
+    ]
+  },
+  {
+    "id": 3019,
+    "category": "Films US",
+    "question": "Dans « Rien que pour vos cheveux », quel était le métier de Zohan en Israël ?",
+    "answer": "Agent d'élite du Mossad",
+    "accept": [
+      "Agent d'élite du Mossad"
+    ],
+    "keywords": [
+      [
+        "mossad",
+        "agent",
+        "commando",
+        "soldat",
+        "espion"
+      ]
+    ]
+  },
+  {
+    "id": 3020,
+    "category": "Films US",
+    "question": "Sous quel faux nom Zohan se présente-t-il à New York dans « Rien que pour vos cheveux » ?",
+    "answer": "Scrappy Coco",
+    "accept": [
+      "Scrappy Coco"
+    ],
+    "keywords": [
+      [
+        "scrappy",
+        "coco"
+      ]
+    ]
+  },
+  {
+    "id": 3021,
+    "category": "Films US",
+    "question": "Dans « Rien que pour vos cheveux », comment s'appelle le terroriste ennemi juré de Zohan, joué par John Turturro ?",
+    "answer": "Le Fantôme (The Phantom)",
+    "accept": [
+      "Le Fantôme"
+    ],
+    "keywords": [
+      [
+        "fantome",
+        "phantom"
+      ]
+    ]
+  },
+  {
+    "id": 3022,
+    "category": "Films US",
+    "question": "Dans « Rien que pour vos cheveux », quelle purée de pois chiches Zohan met-il partout, même pour éteindre un feu ?",
+    "answer": "Le houmous",
+    "accept": [
+      "Le houmous"
+    ],
+    "keywords": [
+      [
+        "houmous",
+        "hummus",
+        "houmos",
+        "humus"
+      ]
+    ]
+  },
+  {
+    "id": 3023,
+    "category": "Films US",
+    "question": "Dans « Rien que pour vos cheveux », quel célèbre coiffeur américain inspire Zohan, avec son vieux livre de coupes des années 80 ?",
+    "answer": "Paul Mitchell",
+    "accept": [
+      "Paul Mitchell"
+    ],
+    "keywords": [
+      [
+        "mitchell"
+      ]
+    ]
+  },
+  {
+    "id": 3024,
+    "category": "Films US",
+    "question": "Dans « Last Action Hero », qui joue le policier de cinéma Jack Slater ?",
+    "answer": "Arnold Schwarzenegger",
+    "accept": [
+      "Arnold Schwarzenegger"
+    ],
+    "keywords": [
+      [
+        "schwarzenegger",
+        "arnold"
+      ]
+    ]
+  },
+  {
+    "id": 3025,
+    "category": "Films US",
+    "question": "Dans « Last Action Hero », grâce à quoi le jeune Danny entre-t-il dans le film de Jack Slater ?",
+    "answer": "Un ticket de cinéma magique",
+    "accept": [
+      "Un ticket de cinéma magique"
+    ],
+    "keywords": [
+      [
+        "ticket",
+        "billet"
+      ]
+    ]
+  },
+  {
+    "id": 3026,
+    "category": "Films US",
+    "question": "Dans « Last Action Hero », à quel célèbre magicien le ticket magique avait-il appartenu ?",
+    "answer": "Harry Houdini",
+    "accept": [
+      "Harry Houdini"
+    ],
+    "keywords": [
+      [
+        "houdini"
+      ]
+    ]
+  },
+  {
+    "id": 3027,
+    "category": "Films US",
+    "question": "Qui a réalisé « Last Action Hero » (et « Piège de cristal ») ?",
+    "answer": "John McTiernan",
+    "accept": [
+      "John McTiernan"
+    ],
+    "keywords": [
+      [
+        "mctiernan",
+        "mc tiernan"
+      ]
+    ]
+  },
+  {
+    "id": 3028,
+    "category": "Films US",
+    "question": "Dans le monde de cinéma de « Last Action Hero », quel acteur joue Terminator sur l'affiche de « Terminator 2 » ?",
+    "answer": "Sylvester Stallone",
+    "accept": [
+      "Sylvester Stallone"
+    ],
+    "keywords": [
+      [
+        "stallone"
+      ]
+    ]
+  },
+  {
+    "id": 3029,
+    "category": "Films US",
+    "question": "Dans « Last Action Hero », quel personnage du « Septième Sceau » d'Ingmar Bergman sort de l'écran ?",
+    "answer": "La Mort",
+    "accept": [
+      "La Mort"
+    ],
+    "keywords": [
+      [
+        "mort"
+      ]
+    ]
+  },
+  {
+    "id": 3030,
+    "category": "Films US",
+    "question": "Dans « Last Action Hero », quel rôle de Shakespeare Danny imagine-t-il pour Schwarzenegger pendant un cours d'anglais ?",
+    "answer": "Hamlet",
+    "accept": [
+      "Hamlet"
+    ],
+    "keywords": [
+      [
+        "hamlet"
+      ]
+    ]
+  },
+  {
+    "id": 3031,
+    "category": "Films US",
+    "question": "Dans « Last Action Hero », qui donne le ticket magique à Danny ?",
+    "answer": "Nick, le vieux projectionniste du cinéma",
+    "accept": [
+      "Nick, le vieux projectionniste du cinéma"
+    ],
+    "keywords": [
+      [
+        "nick",
+        "projectionniste"
+      ]
+    ]
+  },
+  {
+    "id": 3032,
+    "category": "Films US",
+    "question": "Qui a réalisé « True Lies » (1994) ?",
+    "answer": "James Cameron",
+    "accept": [
+      "James Cameron"
+    ],
+    "keywords": [
+      [
+        "cameron"
+      ]
+    ]
+  },
+  {
+    "id": 3033,
+    "category": "Films US",
+    "question": "Dans « True Lies », qui joue Helen, la femme d'Harry Tasker ?",
+    "answer": "Jamie Lee Curtis",
+    "accept": [
+      "Jamie Lee Curtis"
+    ],
+    "keywords": [
+      [
+        "curtis",
+        "jamie lee"
+      ]
+    ]
+  },
+  {
+    "id": 3034,
+    "category": "Films US",
+    "question": "Dans « True Lies », quel faux métier Harry Tasker fait-il croire à sa famille ?",
+    "answer": "Commercial en informatique",
+    "accept": [
+      "Commercial en informatique"
+    ],
+    "keywords": [
+      [
+        "informatique",
+        "ordinateur",
+        "ordinateurs",
+        "commercial",
+        "representant",
+        "vendeur"
+      ]
+    ]
+  },
+  {
+    "id": 3035,
+    "category": "Films US",
+    "question": "De quelle comédie française de Claude Zidi « True Lies » est-il le remake ?",
+    "answer": "La Totale !",
+    "accept": [
+      "La Totale !"
+    ],
+    "keywords": [
+      [
+        "totale"
+      ]
+    ]
+  },
+  {
+    "id": 3036,
+    "category": "Films US",
+    "question": "Dans « True Lies », qui joue Gib, le collègue et ami d'Harry ?",
+    "answer": "Tom Arnold",
+    "accept": [
+      "Tom Arnold"
+    ],
+    "keywords": [
+      [
+        "tom arnold"
+      ]
+    ]
+  },
+  {
+    "id": 3037,
+    "category": "Films US",
+    "question": "À la fin de « True Lies », quel avion de chasse Harry pilote-t-il pour sauver sa fille ?",
+    "answer": "Un Harrier",
+    "accept": [
+      "Un Harrier"
+    ],
+    "keywords": [
+      [
+        "harrier",
+        "avion de chasse",
+        "jet"
+      ]
+    ]
+  },
+  {
+    "id": 3038,
+    "category": "Films US",
+    "question": "Dans « True Lies », où Harry poursuit-il à cheval un terroriste à moto ?",
+    "answer": "Dans un grand hôtel, jusque dans l'ascenseur",
+    "accept": [
+      "Dans un grand hôtel, jusque dans l'ascenseur"
+    ],
+    "keywords": [
+      [
+        "hotel",
+        "ascenseur"
+      ]
+    ]
+  },
+  {
+    "id": 3039,
+    "category": "Films US",
+    "question": "Quel est le nom de famille du personnage de Schwarzenegger dans « True Lies » ?",
+    "answer": "Tasker",
+    "accept": [
+      "Tasker"
+    ],
+    "keywords": [
+      [
+        "tasker"
+      ]
+    ]
+  },
+  {
+    "id": 3040,
+    "category": "Films français",
+    "question": "Qui a réalisé « OSS 117 : Le Caire, nid d'espions » et « OSS 117 : Rio ne répond plus » ?",
+    "answer": "Michel Hazanavicius",
+    "accept": [
+      "Michel Hazanavicius"
+    ],
+    "keywords": [
+      [
+        "hazanavicius"
+      ]
+    ]
+  },
+  {
+    "id": 3041,
+    "category": "Films français",
+    "question": "Dans « OSS 117 : Le Caire, nid d'espions », sous quelle couverture Hubert se fait-il passer ?",
+    "answer": "Directeur d'une société d'élevage de poulets",
+    "accept": [
+      "Directeur d'une société d'élevage de poulets"
+    ],
+    "keywords": [
+      [
+        "poulet",
+        "poulets",
+        "elevage",
+        "volaille"
+      ]
+    ]
+  },
+  {
+    "id": 3042,
+    "category": "Films français",
+    "question": "Dans « OSS 117 : Le Caire, nid d'espions », qui joue Larmina, l'assistante égyptienne d'Hubert ?",
+    "answer": "Bérénice Bejo",
+    "accept": [
+      "Bérénice Bejo"
+    ],
+    "keywords": [
+      [
+        "bejo"
+      ]
+    ]
+  },
+  {
+    "id": 3043,
+    "category": "Films français",
+    "question": "Dans « OSS 117 : Le Caire, nid d'espions », sur la mort de quel ami et ancien collègue Hubert vient-il enquêter ?",
+    "answer": "Jack Jefferson",
+    "accept": [
+      "Jack Jefferson"
+    ],
+    "keywords": [
+      [
+        "jefferson"
+      ]
+    ]
+  },
+  {
+    "id": 3044,
+    "category": "Films français",
+    "question": "Dans « OSS 117 : Le Caire, nid d'espions », quelle chanson de Dalida Hubert chante-t-il en arabe ?",
+    "answer": "« Bambino »",
+    "accept": [
+      "Bambino"
+    ],
+    "keywords": [
+      [
+        "bambino"
+      ]
+    ]
+  },
+  {
+    "id": 3045,
+    "category": "Films français",
+    "question": "Dans « OSS 117 : Le Caire, nid d'espions », que fait Hubert au muezzin qui le réveille à l'aube ?",
+    "answer": "Il monte le faire taire (en le frappant)",
+    "accept": [
+      "Il monte le faire taire"
+    ],
+    "keywords": [
+      [
+        "frappe",
+        "taire",
+        "assomme",
+        "cogne",
+        "silence",
+        "frapper",
+        "tape"
+      ]
+    ]
+  },
+  {
+    "id": 3046,
+    "category": "Films français",
+    "question": "« Comment est votre blanquette ? » : de quel OSS 117 vient cette réplique ?",
+    "answer": "OSS 117 : Le Caire, nid d'espions",
+    "accept": [
+      "OSS 117 : Le Caire, nid d'espions"
+    ],
+    "keywords": [
+      [
+        "caire"
+      ]
+    ]
+  },
+  {
+    "id": 3047,
+    "category": "Films français",
+    "question": "En quelle année se déroule « OSS 117 : Rio ne répond plus » ?",
+    "answer": "1967",
+    "accept": [
+      "1967"
+    ]
+  },
+  {
+    "id": 3048,
+    "category": "Films français",
+    "question": "Dans « OSS 117 : Rio ne répond plus », qui Hubert doit-il retrouver au Brésil ?",
+    "answer": "Un ancien nazi, le professeur von Zimmel",
+    "accept": [
+      "Un ancien nazi, le professeur von Zimmel"
+    ],
+    "keywords": [
+      [
+        "nazi",
+        "zimmel"
+      ]
+    ]
+  },
+  {
+    "id": 3049,
+    "category": "Films français",
+    "question": "Dans « OSS 117 : Rio ne répond plus », pour quel service secret travaille Dolorès, avec qui Hubert fait équipe ?",
+    "answer": "Le Mossad",
+    "accept": [
+      "Le Mossad"
+    ],
+    "keywords": [
+      [
+        "mossad"
+      ]
+    ]
+  },
+  {
+    "id": 3050,
+    "category": "Films français",
+    "question": "Qui joue Cléopâtre dans « Astérix et Obélix : Mission Cléopâtre » ?",
+    "answer": "Monica Bellucci",
+    "accept": [
+      "Monica Bellucci"
+    ],
+    "keywords": [
+      [
+        "bellucci",
+        "belluci"
+      ]
+    ]
+  },
+  {
+    "id": 3051,
+    "category": "Films français",
+    "question": "Qui joue Astérix dans « Astérix et Obélix : Mission Cléopâtre » ?",
+    "answer": "Christian Clavier",
+    "accept": [
+      "Christian Clavier"
+    ],
+    "keywords": [
+      [
+        "clavier"
+      ]
+    ]
+  },
+  {
+    "id": 3052,
+    "category": "Films français",
+    "question": "Qui joue Jules César dans « Astérix et Obélix : Mission Cléopâtre » ?",
+    "answer": "Alain Chabat",
+    "accept": [
+      "Alain Chabat"
+    ],
+    "keywords": [
+      [
+        "chabat"
+      ]
+    ]
+  },
+  {
+    "id": 3053,
+    "category": "Films français",
+    "question": "Dans « Mission Cléopâtre », qui joue Otis, le scribe ?",
+    "answer": "Édouard Baer",
+    "accept": [
+      "Édouard Baer"
+    ],
+    "keywords": [
+      [
+        "baer"
+      ]
+    ]
+  },
+  {
+    "id": 3054,
+    "category": "Films français",
+    "question": "Dans « Mission Cléopâtre », que doit construire Numérobis en trois mois ?",
+    "answer": "Un palais pour César",
+    "accept": [
+      "Un palais pour César"
+    ],
+    "keywords": [
+      [
+        "palais"
+      ]
+    ]
+  },
+  {
+    "id": 3055,
+    "category": "Films français",
+    "question": "Dans « Mission Cléopâtre », comment s'appelle l'architecte rival de Numérobis ?",
+    "answer": "Amonbofis",
+    "accept": [
+      "Amonbofis"
+    ],
+    "keywords": [
+      [
+        "amonbofis"
+      ]
+    ]
+  },
+  {
+    "id": 3056,
+    "category": "Films français",
+    "question": "Dans « Mission Cléopâtre », qui joue Amonbofis ?",
+    "answer": "Gérard Darmon",
+    "accept": [
+      "Gérard Darmon"
+    ],
+    "keywords": [
+      [
+        "darmon"
+      ]
+    ]
+  },
+  {
+    "id": 3057,
+    "category": "Films français",
+    "question": "Dans « Mission Cléopâtre », quel personnage se lance dans la tirade « Moi, je ne crois pas qu'il y ait de bonne ou de mauvaise situation » ?",
+    "answer": "Otis, le scribe",
+    "accept": [
+      "Otis, le scribe"
+    ],
+    "keywords": [
+      [
+        "otis",
+        "scribe"
+      ]
+    ]
+  },
+  {
+    "id": 3058,
+    "category": "Films français",
+    "question": "Dans « Mission Cléopâtre », quel monument Obélix abîme-t-il en l'escaladant ?",
+    "answer": "Le Sphinx (il lui casse le nez)",
+    "accept": [
+      "Le Sphinx"
+    ],
+    "keywords": [
+      [
+        "sphinx"
+      ]
+    ]
+  },
+  {
+    "id": 3059,
+    "category": "Films français",
+    "question": "Comment s'appelle le petit chien d'Obélix ?",
+    "answer": "Idéfix",
+    "accept": [
+      "Idéfix"
+    ],
+    "keywords": [
+      [
+        "idefix"
+      ]
+    ]
   }
 ]
