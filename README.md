@@ -11,7 +11,8 @@ Un blind test cinéma à jouer entre amis, sur téléphone ou sur ordinateur.
    - **Questions** : on choisit une catégorie (ou toutes), puis 10 questions tirées au hasard. Le chrono s'adapte à la longueur de la réponse : **20 secondes** pour une réponse courte (jusqu'à 20 caractères), puis **1 seconde de plus tous les 2 caractères**, jusqu'à **45 secondes** maximum.
    - **Extraits sonores** : un extrait de musique ou de dialogue, **10 secondes** pour trouver le film. *(en construction)*
 3. Bonne réponse = **100 points**, plus un **bonus de vitesse** pouvant aller jusqu'à 100 points. Mauvaise réponse ou temps écoulé : 0.
-4. Le **classement** garde le meilleur score de chaque joueur, catégorie par catégorie.
+4. **Duel** : à la fin d'une partie, touche « Défier quelqu'un sur ces questions » et envoie le lien obtenu. Ton adversaire joue exactement les mêmes questions (une seule tentative), puis chacun voit le comparatif question par question dans « Mes duels ». Le même lien peut défier plusieurs personnes.
+5. Le **classement** garde le meilleur score de chaque joueur, catégorie par catégorie.
 
 Pas besoin d'écrire la réponse parfaitement : les majuscules, les accents, les articles (« le », « la »…) et les petites fautes de frappe sont tolérés.
 

@@ -250,3 +250,25 @@ table.board tr.me td { color: var(--text); font-weight: 700; }
   cursor: pointer;
 }
 .chip.on { border-color: var(--gold); color: var(--text); }
+
+/* ---- Duels ---- */
+.duel-share { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; text-align: left; }
+.duel-link {
+  font-family: ui-monospace, Menlo, monospace;
+  font-size: 13px;
+  word-break: break-all;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  color: var(--gold);
+}
+.duel-detail { margin-top: 18px; display: flex; flex-direction: column; gap: 10px; }
+.duel-q { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.duel-q-text { font-size: 15px; line-height: 1.35; }
+.duel-q-answer { font-size: 13px; color: var(--muted); margin: 4px 0 8px; }
+.duel-q-players { display: flex; flex-wrap: wrap; gap: 6px; }
+.pill { font-size: 13px; padding: 4px 9px; border-radius: 99px; border: 1px solid var(--line); }
+.pill.ok { border-color: var(--green); color: var(--green); }
+.pill.ko { border-color: var(--red); color: #ff8a7a; }

@@ -15,6 +15,7 @@ export async function POST(req: Request) {
   const correct = !timedOut && isCorrect(String(answer ?? "").slice(0, 200), q);
   const gained = correct ? points(limit * 1000 - elapsed, limit) : 0;
 
+  game.h = [...(game.h ?? []), [q.id, correct ? 1 : 0, gained, Math.min(elapsed, limit * 1000)]];
   game.s += gained;
   game.c += correct ? 1 : 0;
   game.i += 1;

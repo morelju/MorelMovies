@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-type Screen = "loading" | "login" | "home" | "pick" | "play" | "board" | "clips";
+type Screen = "loading" | "login" | "home" | "pick" | "play" | "board" | "clips" | "duel" | "duels";
 
 type Cat = { name: string; count: number };
 const ALL = "Toutes catégories";
@@ -52,16 +52,33 @@ export default function Home() {
   const [pseudo, setPseudo] = useState<string | null>(null);
   const [gameKey, setGameKey] = useState(0);
   const [category, setCategory] = useState(ALL);
+  const [duelId, setDuelId] = useState<string | null>(null);
+  const [playDuel, setPlayDuel] = useState<string | null>(null);
+
+  const afterLogin = useCallback(() => {
+    const link = new URLSearchParams(window.location.search).get("duel");
+    if (link) {
+      window.history.replaceState(null, "", "/");
+      setDuelId(link);
+      setScreen("duel");
+    } else setScreen("home");
+  }, []);
 
   useEffect(() => {
     fetch("/api/me")
       .then((r) => r.json())
       .then((d) => {
         setPseudo(d.pseudo);
-        setScreen(d.pseudo ? "home" : "login");
+        if (d.pseudo) afterLogin();
+        else setScreen("login");
       })
       .catch(() => setScreen("login"));
-  }, []);
+  }, [afterLogin]);
+
+  const openDuel = (id: string) => {
+    setDuelId(id);
+    setScreen("duel");
+  };
 
   const logout = async () => {
     await post("/api/logout");
@@ -88,7 +105,7 @@ export default function Home() {
         <Login
           onDone={(p) => {
             setPseudo(p);
-            setScreen("home");
+            afterLogin();
           }}
         />
       )}
@@ -97,6 +114,7 @@ export default function Home() {
         <Pick
           onPick={(c) => {
             setCategory(c);
+            setPlayDuel(null);
             setGameKey((k) => k + 1);
             setScreen("play");
           }}
@@ -108,6 +126,8 @@ export default function Home() {
           key={gameKey}
           pseudo={pseudo!}
           category={category}
+          duel={playDuel}
+          onDuel={openDuel}
           onQuit={() => setScreen("home")}
           onBoard={() => setScreen("board")}
           onReplay={() => setGameKey((k) => k + 1)}
@@ -116,6 +136,19 @@ export default function Home() {
       )}
       {screen === "board" && <Board pseudo={pseudo} initial={category} onBack={() => setScreen("home")} />}
       {screen === "clips" && <Clips onBack={() => setScreen("home")} />}
+      {screen === "duel" && duelId && (
+        <DuelView
+          id={duelId}
+          pseudo={pseudo!}
+          onPlay={() => {
+            setPlayDuel(duelId);
+            setGameKey((k) => k + 1);
+            setScreen("play");
+          }}
+          onBack={() => setScreen("home")}
+        />
+      )}
+      {screen === "duels" && <MyDuels pseudo={pseudo!} onOpen={openDuel} onBack={() => setScreen("home")} />}
     </main>
   );
 }
@@ -175,6 +208,13 @@ function Menu({ go }: { go: (s: Screen) => void }) {
           <div>
             <strong>Questions</strong>
             <span>10 questions au hasard · 20 à 30 secondes chacune</span>
+          </div>
+        </button>
+        <button className="card" onClick={() => go("duels")}>
+          <span className="icon">⚔️</span>
+          <div>
+            <strong>Mes duels</strong>
+            <span>Défie la famille sur les mêmes questions</span>
           </div>
         </button>
         <button className="card" onClick={() => go("clips")}>
@@ -239,6 +279,8 @@ function Pick({ onPick, onBack }: { onPick: (c: string) => void; onBack: () => v
 function Game({
   pseudo,
   category,
+  duel,
+  onDuel,
   onQuit,
   onBoard,
   onReplay,
@@ -246,6 +288,8 @@ function Game({
 }: {
   pseudo: string;
   category: string;
+  duel: string | null;
+  onDuel: (id: string) => void;
   onQuit: () => void;
   onBoard: () => void;
   onReplay: () => void;
@@ -257,7 +301,9 @@ function Game({
   const [current, setCurrent] = useState<Current | null>(null);
   const [answer, setAnswer] = useState("");
   const [result, setResult] = useState<Result | null>(null);
-  const [final, setFinal] = useState<{ score: number; correct: number; total: number } | null>(null);
+  const [final, setFinal] = useState<{ score: number; correct: number; total: number; token: string } | null>(null);
+  const [mode, setMode] = useState(category);
+  const [challenge, setChallenge] = useState<string>("idle");
   const [leftMs, setLeftMs] = useState(0);
   const [score, setScore] = useState(0);
   const [error, setError] = useState("");
@@ -289,13 +335,14 @@ function Game({
   }, []);
 
   useEffect(() => {
-    post<{ token: string; total: number }>("/api/quiz/start", { category })
+    post<{ token: string; total: number; mode: string }>("/api/quiz/start", duel ? { duel } : { category })
       .then((d) => {
         setTotal(d.total);
+        setMode(d.mode);
         loadQuestion(d.token);
       })
       .catch((e) => setError(e.message));
-  }, [loadQuestion, category]);
+  }, [loadQuestion, category, duel]);
 
   const submit = useCallback(async () => {
     if (sending.current || !tokenRef.current) return;
@@ -310,7 +357,9 @@ function Game({
       setScore(d.score);
       inputRef.current?.blur();
       if (d.done) {
-        const f = await post<{ score: number; correct: number; total: number }>("/api/quiz/finish", { token: d.token });
+        const f = await post<{ score: number; correct: number; total: number; token: string }>("/api/quiz/finish", {
+          token: d.token,
+        });
         setFinal(f);
       }
     } catch (e) {
@@ -350,7 +399,8 @@ function Game({
     <>
       <div className="progress">
         <span>
-          Question {current.index + 1} / {total}
+          {duel ? "⚔️ Duel · " : ""}
+          {mode === ALL ? "" : `${mode} · `}Question {current.index + 1} / {total}
         </span>
         <span>{score} pts</span>
       </div>
@@ -423,12 +473,40 @@ function Game({
               <p className="muted">
                 {final.correct} bonne{final.correct > 1 ? "s" : ""} réponse{final.correct > 1 ? "s" : ""} sur {final.total}
               </p>
-              <button className="btn" onClick={onReplay}>
-                Rejouer ({category})
-              </button>
-              <button className="btn ghost" onClick={onChange}>
-                Changer de catégorie
-              </button>
+              {duel ? (
+                <button className="btn" onClick={() => onDuel(duel)}>
+                  ⚔️ Voir le résultat du duel
+                </button>
+              ) : (
+                <>
+                  {challenge === "idle" || challenge === "busy" ? (
+                    <button
+                      className="btn"
+                      disabled={challenge === "busy"}
+                      onClick={async () => {
+                        setChallenge("busy");
+                        try {
+                          const r = await post<{ id: string }>("/api/duel/create", { token: final.token });
+                          setChallenge(r.id);
+                        } catch (e) {
+                          setChallenge("idle");
+                          setError((e as Error).message);
+                        }
+                      }}
+                    >
+                      ⚔️ Défier quelqu&apos;un sur ces questions
+                    </button>
+                  ) : (
+                    <ShareDuel id={challenge} pseudo={pseudo} score={final.score} />
+                  )}
+                  <button className="btn ghost" onClick={onReplay}>
+                    Rejouer ({category})
+                  </button>
+                  <button className="btn ghost" onClick={onChange}>
+                    Changer de catégorie
+                  </button>
+                </>
+              )}
               <button className="btn ghost" onClick={onBoard}>
                 Voir le classement
               </button>
@@ -508,6 +586,284 @@ function Clips({ onBack }: { onBack: () => void }) {
       </p>
       <div className="spacer" />
       <button className="btn ghost" onClick={onBack}>
+        Retour
+      </button>
+    </>
+  );
+}
+
+function duelLink(id: string) {
+  return `${window.location.origin}/?duel=${id}`;
+}
+
+function ShareDuel({ id, pseudo, score }: { id: string; pseudo: string; score: number }) {
+  const [copied, setCopied] = useState(false);
+  const link = duelLink(id);
+  const text = `⚔️ ${pseudo} te défie sur Morel Movies ! Score à battre : ${score} points.`;
+  const share = async () => {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: "Morel Movies — Duel", text, url: link });
+        return;
+      } catch {
+        /* partage annulé : on copie le lien */
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(`${text} ${link}`);
+      setCopied(true);
+    } catch {
+      /* presse-papiers indisponible */
+    }
+  };
+  return (
+    <div className="duel-share">
+      <p className="muted" style={{ margin: "0 0 8px" }}>
+        Envoie ce lien : les mêmes questions attendent ton adversaire.
+      </p>
+      <div className="duel-link">{link}</div>
+      <button className="btn" onClick={share}>
+        {copied ? "Lien copié ✓" : "Partager le lien"}
+      </button>
+    </div>
+  );
+}
+
+type DuelData = {
+  id: string;
+  creator: string;
+  mode: string;
+  total: number;
+  status: "new" | "done" | "abandoned";
+  players: {
+    pseudo: string;
+    finished: boolean;
+    score: number | null;
+    correct: number | null;
+    details: [number, number, number, number][] | null;
+  }[];
+  questions: { id: number; question: string; answer: string }[] | null;
+};
+
+function DuelView({
+  id,
+  pseudo,
+  onPlay,
+  onBack,
+}: {
+  id: string;
+  pseudo: string;
+  onPlay: () => void;
+  onBack: () => void;
+}) {
+  const [data, setData] = useState<DuelData | null>(null);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    fetch(`/api/duel/${encodeURIComponent(id)}`)
+      .then(async (r) => {
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.error ?? "Erreur");
+        setData(d);
+      })
+      .catch((e) => setError(e.message));
+  }, [id]);
+
+  const back = (
+    <button className="btn ghost" onClick={onBack} style={{ marginTop: 24 }}>
+      Retour
+    </button>
+  );
+
+  if (error)
+    return (
+      <>
+        <h2>⚔️ Duel</h2>
+        <p className="error">{error}</p>
+        {back}
+      </>
+    );
+  if (!data) return <p className="muted">Chargement du duel…</p>;
+
+  const finished = data.players.filter((p) => p.finished);
+  const creatorScore = data.players.find((p) => p.pseudo === data.creator)?.score;
+  const others = finished.filter((p) => p.pseudo !== data.creator);
+
+  if (data.status === "new") {
+    return (
+      <>
+        <h1>
+          {data.creator} te <em>défie !</em>
+        </h1>
+        <p className="lead">
+          {data.mode} · {data.total} questions, les mêmes pour tout le monde.
+          {creatorScore != null && (
+            <>
+              <br />
+              Score à battre : <b style={{ color: "var(--gold)" }}>{creatorScore} points</b>
+            </>
+          )}
+        </p>
+        {others.length > 0 && <p className="muted">Déjà relevé par : {others.map((p) => p.pseudo).join(", ")}</p>}
+        <p className="muted">Une seule tentative : si tu quittes en cours de route, la partie est perdue.</p>
+        <button className="btn" onClick={onPlay}>
+          Relever le défi
+        </button>
+        {back}
+      </>
+    );
+  }
+
+  if (data.status === "abandoned") {
+    return (
+      <>
+        <h2>⚔️ Duel de {data.creator}</h2>
+        <p className="lead">Tu as commencé ce duel sans le terminer : il ne peut plus être rejoué.</p>
+        {back}
+      </>
+    );
+  }
+
+  const best = Math.max(...finished.map((p) => p.score ?? 0));
+  const winners = finished.filter((p) => p.score === best).map((p) => p.pseudo);
+  const waiting = finished.length < 2;
+
+  return (
+    <>
+      <h2>⚔️ Duel de {data.creator}</h2>
+      <p className="muted" style={{ marginTop: -4 }}>
+        {data.mode} · {data.total} questions
+      </p>
+      <div className="feedback good" style={{ textAlign: "center" }}>
+        {waiting ? (
+          <div className="verdict" style={{ color: "var(--text)" }}>
+            En attente d&apos;un adversaire…
+          </div>
+        ) : (
+          <div className="verdict">
+            {winners.length > 1
+              ? `Égalité entre ${winners.join(" et ")} !`
+              : winners[0] === pseudo
+                ? "🏆 Tu as gagné !"
+                : `🏆 ${winners[0]} l'emporte`}
+          </div>
+        )}
+      </div>
+
+      <table className="board">
+        <tbody>
+          {[...finished]
+            .sort((a, b) => (b.score ?? 0) - (a.score ?? 0))
+            .map((p, i) => (
+              <tr key={p.pseudo} className={p.pseudo === pseudo ? "me" : ""}>
+                <td>{i + 1}</td>
+                <td>
+                  {p.pseudo}{" "}
+                  <span className="muted">
+                    · {p.correct}/{data.total}
+                  </span>
+                </td>
+                <td>{p.score}</td>
+              </tr>
+            ))}
+        </tbody>
+      </table>
+
+      {data.questions && (
+        <div className="duel-detail">
+          {data.questions.map((q, qi) => (
+            <div key={q.id} className="duel-q">
+              <div className="duel-q-text">
+                <span className="muted">{qi + 1}.</span> {q.question}
+              </div>
+              <div className="duel-q-answer">Réponse : {q.answer}</div>
+              <div className="duel-q-players">
+                {finished.map((p) => {
+                  const d = p.details?.find((x) => x[0] === q.id);
+                  const ok = d?.[1] === 1;
+                  return (
+                    <span key={p.pseudo} className={`pill ${ok ? "ok" : "ko"}`}>
+                      {p.pseudo} {ok && d ? `✓ +${d[2]} · ${(d[3] / 1000).toFixed(1)} s` : "✗"}
+                    </span>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      <div style={{ marginTop: 20 }}>
+        <ShareDuel id={data.id} pseudo={data.creator} score={creatorScore ?? 0} />
+      </div>
+      {back}
+    </>
+  );
+}
+
+type DuelSummary = {
+  id: string;
+  creator: string;
+  mode: string;
+  created_at: string;
+  players: { pseudo: string; score: number | null; finished: boolean }[];
+};
+
+function MyDuels({ pseudo, onOpen, onBack }: { pseudo: string; onOpen: (id: string) => void; onBack: () => void }) {
+  const [duels, setDuels] = useState<DuelSummary[] | null>(null);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    fetch("/api/duel/mine")
+      .then(async (r) => {
+        const d = await r.json();
+        if (!r.ok) throw new Error(d.error ?? "Erreur");
+        setDuels(d.duels);
+      })
+      .catch((e) => setError(e.message));
+  }, []);
+
+  const label = (d: DuelSummary) => {
+    const done = d.players.filter((p) => p.finished);
+    const me = d.players.find((p) => p.pseudo === pseudo);
+    if (!me?.finished) return "abandonné";
+    if (done.length < 2) return "en attente";
+    const best = Math.max(...done.map((p) => p.score ?? 0));
+    if (me.score === best) return done.filter((p) => p.score === best).length > 1 ? "égalité" : "🏆 gagné";
+    return "perdu";
+  };
+
+  return (
+    <>
+      <h2>⚔️ Mes duels</h2>
+      <p className="lead">
+        Pour lancer un duel, joue une partie normale puis touche « Défier quelqu&apos;un sur ces questions » : tu
+        obtiens un lien à envoyer.
+      </p>
+      {error && <p className="error">{error}</p>}
+      {!duels && !error && <p className="muted">Chargement…</p>}
+      {duels?.length === 0 && <p className="muted">Aucun duel pour l&apos;instant.</p>}
+      <div className="stack">
+        {duels?.map((d) => (
+          <button key={d.id} className="card" onClick={() => onOpen(d.id)}>
+            <span className="icon">{ICONS[d.mode] ?? "⚔️"}</span>
+            <div style={{ flex: 1 }}>
+              <strong>
+                {d.creator === pseudo ? "Mon défi" : `Défi de ${d.creator}`} <span className="tag">{label(d)}</span>
+              </strong>
+              <span>
+                {d.mode} ·{" "}
+                {d.players
+                  .filter((p) => p.finished)
+                  .map((p) => `${p.pseudo} ${p.score}`)
+                  .join(" · ")}
+              </span>
+            </div>
+          </button>
+        ))}
+      </div>
+      <div className="spacer" />
+      <button className="btn ghost" onClick={onBack} style={{ marginTop: 24 }}>
         Retour
       </button>
     </>

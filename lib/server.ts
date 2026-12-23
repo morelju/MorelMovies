@@ -103,7 +103,13 @@ export type Game = {
   s: number; // score
   c: number; // bonnes réponses
   m: string; // catégorie jouée (ou "Toutes catégories")
+  h?: [number, number, number, number][]; // détail : [id question, juste (0/1), points, temps en ms]
+  d?: string; // identifiant du duel, le cas échéant
 };
+
+export function duelGame(pseudo: string, duelId: string, ids: number[], mode: string): Game {
+  return { g: randomUUID(), p: pseudo, ids, i: 0, t: null, s: 0, c: 0, m: mode, h: [], d: duelId };
+}
 
 export function newGame(pseudo: string, category: string): Game {
   const known = QUESTIONS.some((q) => q.category === category);
@@ -122,17 +128,18 @@ export function newGame(pseudo: string, category: string): Game {
     s: 0,
     c: 0,
     m: mode,
+    h: [],
   };
 }
 
 // ---------- Classement (optionnel) ----------
-function sql() {
+export function sql() {
   const url = process.env.DATABASE_URL;
   return url ? neon(url) : null;
 }
 
 let ready = false;
-async function ensureTable() {
+export async function ensureTable() {
   const db = sql();
   if (!db || ready) return db;
   await db`CREATE TABLE IF NOT EXISTS scores (
