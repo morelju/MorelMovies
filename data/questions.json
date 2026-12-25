@@ -13400,5 +13400,157 @@
         "idefix"
       ]
     ]
+  },
+  {
+    "id": 3100,
+    "category": "Films US",
+    "question": "Qui a réalisé « Princess Bride » (1987) ?",
+    "answer": "Rob Reiner",
+    "accept": [
+      "Rob Reiner"
+    ],
+    "keywords": [
+      [
+        "reiner"
+      ]
+    ]
+  },
+  {
+    "id": 3101,
+    "category": "Films US",
+    "question": "Dans « Princess Bride », qui joue Westley, le garçon de ferme devenu héros ?",
+    "answer": "Cary Elwes",
+    "accept": [
+      "Cary Elwes"
+    ],
+    "keywords": [
+      [
+        "elwes"
+      ]
+    ]
+  },
+  {
+    "id": 3102,
+    "category": "Films US",
+    "question": "Complétez la célèbre réplique d'Inigo Montoya : « Je m'appelle Inigo Montoya. Tu as tué mon père… »",
+    "answer": "« … Prépare-toi à mourir. »",
+    "accept": [
+      "Prépare-toi à mourir"
+    ],
+    "keywords": [
+      [
+        "mourir"
+      ]
+    ]
+  },
+  {
+    "id": 3103,
+    "category": "Films US",
+    "question": "Dans « Princess Bride », que répond toujours Westley à Bouton d'or quand elle lui demande quelque chose ?",
+    "answer": "« Comme vous voudrez » (As you wish)",
+    "accept": [
+      "Comme vous voudrez",
+      "As you wish"
+    ],
+    "keywords": [
+      [
+        "voudrez",
+        "voulez",
+        "as you wish"
+      ]
+    ]
+  },
+  {
+    "id": 3104,
+    "category": "Films US",
+    "question": "Dans « Princess Bride », comment s'appelle l'héroïne jouée par Robin Wright, en VF ?",
+    "answer": "Bouton d'or",
+    "accept": [
+      "Bouton d'or",
+      "Buttercup"
+    ],
+    "keywords": [
+      [
+        "bouton",
+        "buttercup"
+      ]
+    ]
+  },
+  {
+    "id": 3105,
+    "category": "Films US",
+    "question": "Quel célèbre catcheur français joue le géant Fezzik dans « Princess Bride » ?",
+    "answer": "André the Giant (André le Géant)",
+    "accept": [
+      "André the Giant",
+      "André le Géant"
+    ],
+    "keywords": [
+      [
+        "andre"
+      ]
+    ]
+  },
+  {
+    "id": 3106,
+    "category": "Films US",
+    "question": "Dans « Princess Bride », quel acteur, célèbre pour « Columbo », joue le grand-père qui lit l'histoire à son petit-fils malade ?",
+    "answer": "Peter Falk",
+    "accept": [
+      "Peter Falk"
+    ],
+    "keywords": [
+      [
+        "falk"
+      ]
+    ]
+  },
+  {
+    "id": 3107,
+    "category": "Films US",
+    "question": "Dans « Princess Bride », sous quel nom Westley revient-il après des années en mer ?",
+    "answer": "Le Redoutable Pirate Roberts",
+    "accept": [
+      "Le Redoutable Pirate Roberts",
+      "Dread Pirate Roberts"
+    ],
+    "keywords": [
+      [
+        "roberts"
+      ]
+    ]
+  },
+  {
+    "id": 3108,
+    "category": "Films US",
+    "question": "Dans « Princess Bride », à quel détail physique Inigo Montoya reconnaîtra-t-il l'assassin de son père ?",
+    "answer": "Il a six doigts à la main droite",
+    "accept": [
+      "six doigts"
+    ],
+    "keywords": [
+      [
+        "six doigts",
+        "6 doigts",
+        "six",
+        "6"
+      ]
+    ]
+  },
+  {
+    "id": 3109,
+    "category": "Films US",
+    "question": "Dans « Princess Bride », quel mot Vizzini répète-t-il sans arrêt ?",
+    "answer": "« Inconcevable ! »",
+    "accept": [
+      "Inconcevable",
+      "Inconceivable"
+    ],
+    "keywords": [
+      [
+        "inconcevable",
+        "inconceivable"
+      ]
+    ]
   }
 ]
