@@ -13552,5 +13552,150 @@
         "inconceivable"
       ]
     ]
+  },
+  {
+    "id": 3110,
+    "category": "Films US",
+    "question": "Qui prête sa voix à Gru dans la version française de « Moi, moche et méchant » ?",
+    "answer": "Gad Elmaleh",
+    "accept": [
+      "Gad Elmaleh"
+    ],
+    "keywords": [
+      [
+        "elmaleh"
+      ]
+    ]
+  },
+  {
+    "id": 3111,
+    "category": "Films US",
+    "question": "Dans « Moi, moche et méchant », quel objet Gru rêve-t-il de voler ?",
+    "answer": "La Lune",
+    "accept": [
+      "La Lune"
+    ],
+    "keywords": [
+      [
+        "lune"
+      ]
+    ]
+  },
+  {
+    "id": 3112,
+    "category": "Films US",
+    "question": "Comment s'appellent les petits assistants jaunes de Gru ?",
+    "answer": "Les Minions",
+    "accept": [
+      "Les Minions"
+    ],
+    "keywords": [
+      [
+        "minion",
+        "minions"
+      ]
+    ]
+  },
+  {
+    "id": 3113,
+    "category": "Films US",
+    "question": "Dans « Moi, moche et méchant », combien de fillettes Gru adopte-t-il ?",
+    "answer": "3 (Margo, Edith et Agnès)",
+    "accept": [
+      "3",
+      "trois"
+    ]
+  },
+  {
+    "id": 3114,
+    "category": "Films US",
+    "question": "Dans « Moi, moche et méchant », comment s'appelle la plus petite des trois fillettes, fan de licornes ?",
+    "answer": "Agnès",
+    "accept": [
+      "Agnès"
+    ],
+    "keywords": [
+      [
+        "agnes"
+      ]
+    ]
+  },
+  {
+    "id": 3115,
+    "category": "Films US",
+    "question": "Dans « Moi, moche et méchant », comment s'appelle le jeune rival de Gru, en survêtement orange ?",
+    "answer": "Vector",
+    "accept": [
+      "Vector"
+    ],
+    "keywords": [
+      [
+        "vector",
+        "victor"
+      ]
+    ]
+  },
+  {
+    "id": 3116,
+    "category": "Films US",
+    "question": "Au début de « Moi, moche et méchant », quel monument célèbre a été volé (et remplacé par une copie gonflable) ?",
+    "answer": "La grande pyramide de Gizeh",
+    "accept": [
+      "La grande pyramide de Gizeh"
+    ],
+    "keywords": [
+      [
+        "pyramide",
+        "pyramides",
+        "gizeh",
+        "kheops"
+      ]
+    ]
+  },
+  {
+    "id": 3117,
+    "category": "Films US",
+    "question": "Dans « Moi, moche et méchant », comment s'appelle le vieux savant sourdingue qui fabrique les gadgets de Gru ?",
+    "answer": "Le Dr Nefario",
+    "accept": [
+      "Dr Nefario"
+    ],
+    "keywords": [
+      [
+        "nefario"
+      ]
+    ]
+  },
+  {
+    "id": 3118,
+    "category": "Films US",
+    "question": "Dans « Moi, moche et méchant », avec quelle arme Gru compte-t-il rendre la Lune assez petite pour l'emporter ?",
+    "answer": "Un rayon rétrécissant",
+    "accept": [
+      "Rayon rétrécissant"
+    ],
+    "keywords": [
+      [
+        "retrecissant",
+        "retrecisseur",
+        "reducteur",
+        "retrecir",
+        "rayon"
+      ]
+    ]
+  },
+  {
+    "id": 3119,
+    "category": "Films US",
+    "question": "Qui a réalisé « Moi, moche et méchant » (2010) avec Chris Renaud ?",
+    "answer": "Pierre Coffin",
+    "accept": [
+      "Pierre Coffin"
+    ],
+    "keywords": [
+      [
+        "coffin"
+      ]
+    ]
   }
 ]
